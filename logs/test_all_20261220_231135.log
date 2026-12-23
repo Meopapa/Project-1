@@ -1,0 +1,15 @@
+Started: 2026-12-20T23:11:35+07:00
+Project: /home/meopapa/main_data/PRJ1/server/raf_df_experiments
+
+=== unittest discover ===
+/bin/bash: line 1: python: command not found
+
+=== custom variant workflow ===
+/bin/bash: line 1: python: command not found
+
+=== original end-to-end workflow ===
+/bin/bash: line 1: python: command not found
+
+=== summary ===
+unit_rc=127 variant_workflow_rc=127 end_to_end_rc=127
+Finished: 2026-12-20T23:11:35+07:00

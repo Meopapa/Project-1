@@ -1,0 +1,51 @@
+Started: 2026-12-20T23:13:00+07:00
+Interpreter: /home/meopapa/.venvs/spiliformer_rafdb/bin/python
+
+=== unittest discover ===
+test_invalid (test_early_stopping.EarlyStopTests) ... ok
+test_patience_and_delta (test_early_stopping.EarlyStopTests) ... ok
+test_resume_and_reset (test_early_stopping.EarlyStopTests) ... ok
+test_start_and_disabled (test_early_stopping.EarlyStopTests) ... ok
+test_accumulation (test_pipeline.Tests) ... ok
+test_config (test_pipeline.Tests) ... ok
+test_data (test_pipeline.Tests) ... ok
+test_metrics (test_pipeline.Tests) ... ok
+test_mixup (test_pipeline.Tests) ... ok
+test_model (test_pipeline.Tests) ... ok
+test_pretrained (test_pipeline.Tests) ... ok
+test_resume_rng (test_pipeline.Tests) ... ok
+test_unknown_key (test_pipeline.Tests) ... ok
+test_configs_and_output_isolation (test_variants.VariantTests) ... FAIL
+test_legacy_checkpoint_metadata (test_variants.VariantTests) ... ok
+test_reject_invalid_ff_head_split (test_variants.VariantTests) ... ok
+test_resume_rejects_same_shapes_different_heads (test_variants.VariantTests) ... ok
+test_shapes_and_nonzero_backbone_gradient (test_variants.VariantTests) ... ok
+
+======================================================================
+FAIL: test_configs_and_output_isolation (test_variants.VariantTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/meopapa/main_data/PRJ1/server/raf_df_experiments/tests/test_variants.py", line 25, in test_configs_and_output_isolation
+    self.assertEqual(len({a.output_dir for a in args}), len(args))
+AssertionError: 20 != 21
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.064s
+
+FAILED (failures=1)
+
+=== custom variant workflow ===
+train exit 0
+resume exit 0
+test exit 0
+Custom YAML train/resume/test/export workflow: PASS
+
+=== original end-to-end workflow ===
+initial exit 0
+resume exit 0
+test exit 0
+End-to-end train/resume/test/export: PASS
+
+=== summary ===
+unit_rc=1 variant_workflow_rc=0 end_to_end_rc=0
+Finished: 2026-12-20T23:13:38+07:00
