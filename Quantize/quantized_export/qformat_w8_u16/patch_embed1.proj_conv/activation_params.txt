@@ -1,0 +1,29 @@
+Name: model.patch_embed1.proj_conv.activations
+Op type: Conv2d
+Input type: continuous
+Mode: qformat
+
+Input Activation Parameters:
+  bits: 8
+  unsigned: False
+  symmetric: True
+  scale (S_X): 0.03125
+  zero_point (Z_X): 0
+  frac_bits (f_X): 5
+  r_min: -1.993200079202652
+  r_max: 1.993200079202652
+  obs_min: -2.1179039478302
+  obs_max: 2.640000104904175
+
+Output Activation / Membrane Parameters:
+  target: LIF membrane (patch_embed1.proj_lif)
+  u_bits: 16
+  scale_u (S_U): 0.001953125
+  zero_point (Z_U): 0
+  frac_bits_u (f_U): 9
+  q_vth: 512
+  beta_mode: pow2
+  k_beta: 1
+  q_beta: None
+  input_shift_k: 1
+  su_eq_sw_applied: False

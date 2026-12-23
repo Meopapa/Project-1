@@ -1,0 +1,29 @@
+Name: model.head.activations
+Op type: Linear
+Input type: continuous
+Mode: linear
+
+Input Activation Parameters:
+  bits: 8
+  unsigned: True
+  symmetric: False
+  scale (S_X): 0.0038705673989127666
+  zero_point (Z_X): 0
+  frac_bits (f_X): None
+  r_min: 0.0
+  r_max: 0.9869946867227555
+  obs_min: 0.011479591019451618
+  obs_max: 1.024234652519226
+
+Output Activation / Membrane Parameters:
+  target: logits (head)
+  bits: 8
+  unsigned: False
+  symmetric: False
+  scale (S_Y): 0.0251908922662922
+  zero_point (Z_Y): 9
+  frac_bits (f_Y): None
+  r_min: -3.448300540447235
+  r_max: 2.9753769874572753
+  obs_min: -3.477293014526367
+  obs_max: 3.025273323059082

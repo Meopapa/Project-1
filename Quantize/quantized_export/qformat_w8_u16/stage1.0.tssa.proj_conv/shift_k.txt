@@ -1,0 +1,18 @@
+Name: model.stage1.0.tssa.proj_conv.shift_k
+Shape: (48,)
+Number of parameters: 48
+Smallest parameter: -5
+Biggest parameter: -4
+Datatype: int32
+Quantization Parameters:
+  mode: qformat
+  formula: k = f_W + f_X - f_out (right shift by k bits)
+  granularity: per_channel
+  identity_rescale: False
+  f_X: 0
+  f_out: 11
+  output_scale (S_out): 0.00048828125
+
+Values:
+[-4, -4, -4, -4, -5, -5, -5, -5, -4, -5, -4, -5, -4, -5, -4, -5, -4, -5, -5, -4, -4, -5, -5, -5, -5, -4, -4, -5, -4, -5,
+ -5, -4, -5, -4, -5, -5, -5, -5, -5, -4, -4, -4, -5, -5, -5, -5, -5, -5]

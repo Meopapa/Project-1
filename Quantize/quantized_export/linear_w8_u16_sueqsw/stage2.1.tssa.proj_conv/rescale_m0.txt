@@ -1,0 +1,15 @@
+Name: model.stage2.1.tssa.proj_conv.rescale_m0
+Shape: (1,)
+Number of parameters: 1
+Smallest parameter: 1073741824
+Biggest parameter: 1073741824
+Datatype: int32
+Quantization Parameters:
+  mode: linear
+  formula: M = (S_W * S_X) / S_out = 2^(-n) * (M0 / 2^31)
+  granularity: per_tensor
+  identity_rescale: True
+  output_scale (S_out): 0.01607002504169941
+
+Values:
+[1073741824]

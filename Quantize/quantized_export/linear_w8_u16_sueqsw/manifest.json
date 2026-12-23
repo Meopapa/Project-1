@@ -1,0 +1,1220 @@
+{
+  "format": "spiliformer_snn_ptq_v2",
+  "mode": "linear",
+  "weight_bits": 8,
+  "membrane_bits": 16,
+  "beta_mode": "pow2",
+  "su_eq_sw": true,
+  "num_layers": 33,
+  "num_lifs": 36,
+  "num_prompts": 2,
+  "orig_fp32_weight_bytes": 4857120,
+  "exported_binary_bytes": 1237204,
+  "weight_compression_ratio": 3.926,
+  "size_comparison": {
+    "fp32_weights_and_prompts": {
+      "bytes": 4857120,
+      "kb": 4743.28,
+      "mb": 4.6321
+    },
+    "ptq_weights_and_prompts_only": {
+      "bytes": 1214280,
+      "kb": 1185.82,
+      "mb": 1.158
+    },
+    "ptq_weights_only_saved": {
+      "bytes": 3642840,
+      "kb": 3557.46,
+      "mb": 3.4741
+    },
+    "ptq_weights_only_saved_pct": 75.0,
+    "ptq_weights_only_ratio": 4.0,
+    "ptq_full_binary_package": {
+      "bytes": 1237204,
+      "kb": 1208.21,
+      "mb": 1.1799
+    },
+    "ptq_full_binary_saved": {
+      "bytes": 3619916,
+      "kb": 3535.07,
+      "mb": 3.4522
+    },
+    "ptq_full_binary_saved_pct": 74.53,
+    "ptq_full_binary_ratio": 3.926,
+    "inspection_txt_files_separate": {
+      "bytes": 11643639,
+      "kb": 11370.74,
+      "mb": 11.1042
+    }
+  },
+  "layers": {
+    "decoder.0.0.decoder_linear": {
+      "op_type": "Linear",
+      "input_type": "continuous",
+      "granularity": "per_channel",
+      "bits": 8,
+      "shape": [
+        192,
+        192
+      ],
+      "q_weight_file": "decoder.0.0.decoder_linear/q_weight.bin",
+      "q_weight_txt": "decoder.0.0.decoder_linear/q_weight.txt",
+      "q_weight_bytes": 36864,
+      "q_bias_file": "decoder.0.0.decoder_linear/q_bias.bin",
+      "q_bias_txt": "decoder.0.0.decoder_linear/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "decoder.0.0.decoder_linear/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": false,
+      "x_bits": 8,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": false,
+      "out_target_lif": "decoder.0.0.decoder_lif",
+      "rescale_files": {
+        "m0": "decoder.0.0.decoder_linear/rescale_m0.bin",
+        "shift_n": "decoder.0.0.decoder_linear/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "decoder.0.0.decoder_linear/rescale_m0.txt",
+        "shift_n_txt": "decoder.0.0.decoder_linear/rescale_shift.txt"
+      }
+    },
+    "head": {
+      "op_type": "Linear",
+      "input_type": "continuous",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        7,
+        192
+      ],
+      "q_weight_file": "head/q_weight.bin",
+      "q_weight_txt": "head/q_weight.txt",
+      "q_weight_bytes": 1344,
+      "q_bias_file": "head/q_bias.bin",
+      "q_bias_txt": "head/q_bias.txt",
+      "q_bias_bytes": 28,
+      "activation_params_txt": "head/activation_params.txt",
+      "zx": 0,
+      "zy": 8,
+      "x_unsigned": true,
+      "x_bits": 8,
+      "y_bits": 8,
+      "has_padding_zp_offset": false,
+      "identity_rescale": false,
+      "out_target_lif": null,
+      "rescale_files": {
+        "m0": "head/rescale_m0.bin",
+        "shift_n": "head/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "head/rescale_m0.txt",
+        "shift_n_txt": "head/rescale_shift.txt"
+      }
+    },
+    "patch_embed1.proj1_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_channel",
+      "bits": 8,
+      "shape": [
+        48,
+        24,
+        3,
+        3
+      ],
+      "q_weight_file": "patch_embed1.proj1_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed1.proj1_conv/q_weight.txt",
+      "q_weight_bytes": 10368,
+      "q_bias_file": "patch_embed1.proj1_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed1.proj1_conv/q_bias.txt",
+      "q_bias_bytes": 192,
+      "activation_params_txt": "patch_embed1.proj1_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": false,
+      "out_target_lif": "patch_embed1.proj1_lif",
+      "rescale_files": {
+        "m0": "patch_embed1.proj1_conv/rescale_m0.bin",
+        "shift_n": "patch_embed1.proj1_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed1.proj1_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed1.proj1_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed1.proj2_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        48,
+        48,
+        3,
+        3
+      ],
+      "q_weight_file": "patch_embed1.proj2_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed1.proj2_conv/q_weight.txt",
+      "q_weight_bytes": 20736,
+      "q_bias_file": "patch_embed1.proj2_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed1.proj2_conv/q_bias.txt",
+      "q_bias_bytes": 192,
+      "activation_params_txt": "patch_embed1.proj2_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "patch_embed1.proj2_lif",
+      "rescale_files": {
+        "m0": "patch_embed1.proj2_conv/rescale_m0.bin",
+        "shift_n": "patch_embed1.proj2_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed1.proj2_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed1.proj2_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed1.proj_conv": {
+      "op_type": "Conv2d",
+      "input_type": "continuous",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        24,
+        3,
+        3,
+        3
+      ],
+      "q_weight_file": "patch_embed1.proj_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed1.proj_conv/q_weight.txt",
+      "q_weight_bytes": 648,
+      "q_bias_file": "patch_embed1.proj_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed1.proj_conv/q_bias.txt",
+      "q_bias_bytes": 96,
+      "activation_params_txt": "patch_embed1.proj_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": false,
+      "x_bits": 8,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": false,
+      "out_target_lif": "patch_embed1.proj_lif",
+      "rescale_files": {
+        "m0": "patch_embed1.proj_conv/rescale_m0.bin",
+        "shift_n": "patch_embed1.proj_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed1.proj_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed1.proj_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed1.proj_res_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        48,
+        24,
+        1,
+        1
+      ],
+      "q_weight_file": "patch_embed1.proj_res_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed1.proj_res_conv/q_weight.txt",
+      "q_weight_bytes": 1152,
+      "q_bias_file": "patch_embed1.proj_res_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed1.proj_res_conv/q_bias.txt",
+      "q_bias_bytes": 192,
+      "activation_params_txt": "patch_embed1.proj_res_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "patch_embed1.proj_res_lif",
+      "rescale_files": {
+        "m0": "patch_embed1.proj_res_conv/rescale_m0.bin",
+        "shift_n": "patch_embed1.proj_res_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed1.proj_res_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed1.proj_res_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed2.proj3_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        48,
+        3,
+        3
+      ],
+      "q_weight_file": "patch_embed2.proj3_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed2.proj3_conv/q_weight.txt",
+      "q_weight_bytes": 41472,
+      "q_bias_file": "patch_embed2.proj3_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed2.proj3_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "patch_embed2.proj3_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "patch_embed2.proj3_lif",
+      "rescale_files": {
+        "m0": "patch_embed2.proj3_conv/rescale_m0.bin",
+        "shift_n": "patch_embed2.proj3_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed2.proj3_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed2.proj3_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed2.proj4_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        96,
+        3,
+        3
+      ],
+      "q_weight_file": "patch_embed2.proj4_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed2.proj4_conv/q_weight.txt",
+      "q_weight_bytes": 82944,
+      "q_bias_file": "patch_embed2.proj4_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed2.proj4_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "patch_embed2.proj4_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "patch_embed2.proj4_lif",
+      "rescale_files": {
+        "m0": "patch_embed2.proj4_conv/rescale_m0.bin",
+        "shift_n": "patch_embed2.proj4_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed2.proj4_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed2.proj4_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed2.proj_res_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        48,
+        1,
+        1
+      ],
+      "q_weight_file": "patch_embed2.proj_res_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed2.proj_res_conv/q_weight.txt",
+      "q_weight_bytes": 4608,
+      "q_bias_file": "patch_embed2.proj_res_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed2.proj_res_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "patch_embed2.proj_res_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "patch_embed2.proj_res_lif",
+      "rescale_files": {
+        "m0": "patch_embed2.proj_res_conv/rescale_m0.bin",
+        "shift_n": "patch_embed2.proj_res_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed2.proj_res_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed2.proj_res_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed3.proj3_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        192,
+        96,
+        3,
+        3
+      ],
+      "q_weight_file": "patch_embed3.proj3_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed3.proj3_conv/q_weight.txt",
+      "q_weight_bytes": 165888,
+      "q_bias_file": "patch_embed3.proj3_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed3.proj3_conv/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "patch_embed3.proj3_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "patch_embed3.proj3_lif",
+      "rescale_files": {
+        "m0": "patch_embed3.proj3_conv/rescale_m0.bin",
+        "shift_n": "patch_embed3.proj3_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed3.proj3_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed3.proj3_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed3.proj4_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        192,
+        192,
+        3,
+        3
+      ],
+      "q_weight_file": "patch_embed3.proj4_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed3.proj4_conv/q_weight.txt",
+      "q_weight_bytes": 331776,
+      "q_bias_file": "patch_embed3.proj4_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed3.proj4_conv/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "patch_embed3.proj4_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "patch_embed3.proj4_lif",
+      "rescale_files": {
+        "m0": "patch_embed3.proj4_conv/rescale_m0.bin",
+        "shift_n": "patch_embed3.proj4_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed3.proj4_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed3.proj4_conv/rescale_shift.txt"
+      }
+    },
+    "patch_embed3.proj_res_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        192,
+        96,
+        1,
+        1
+      ],
+      "q_weight_file": "patch_embed3.proj_res_conv/q_weight.bin",
+      "q_weight_txt": "patch_embed3.proj_res_conv/q_weight.txt",
+      "q_weight_bytes": 18432,
+      "q_bias_file": "patch_embed3.proj_res_conv/q_bias.bin",
+      "q_bias_txt": "patch_embed3.proj_res_conv/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "patch_embed3.proj_res_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "patch_embed3.proj_res_lif",
+      "rescale_files": {
+        "m0": "patch_embed3.proj_res_conv/rescale_m0.bin",
+        "shift_n": "patch_embed3.proj_res_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "patch_embed3.proj_res_conv/rescale_m0.txt",
+        "shift_n_txt": "patch_embed3.proj_res_conv/rescale_shift.txt"
+      }
+    },
+    "stage1.0.mlp.fc1_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        120,
+        48,
+        1,
+        1
+      ],
+      "q_weight_file": "stage1.0.mlp.fc1_conv/q_weight.bin",
+      "q_weight_txt": "stage1.0.mlp.fc1_conv/q_weight.txt",
+      "q_weight_bytes": 5760,
+      "q_bias_file": "stage1.0.mlp.fc1_conv/q_bias.bin",
+      "q_bias_txt": "stage1.0.mlp.fc1_conv/q_bias.txt",
+      "q_bias_bytes": 480,
+      "activation_params_txt": "stage1.0.mlp.fc1_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage1.0.mlp.fc1_lif",
+      "rescale_files": {
+        "m0": "stage1.0.mlp.fc1_conv/rescale_m0.bin",
+        "shift_n": "stage1.0.mlp.fc1_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage1.0.mlp.fc1_conv/rescale_m0.txt",
+        "shift_n_txt": "stage1.0.mlp.fc1_conv/rescale_shift.txt"
+      }
+    },
+    "stage1.0.mlp.fc2_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        48,
+        120,
+        1,
+        1
+      ],
+      "q_weight_file": "stage1.0.mlp.fc2_conv/q_weight.bin",
+      "q_weight_txt": "stage1.0.mlp.fc2_conv/q_weight.txt",
+      "q_weight_bytes": 5760,
+      "q_bias_file": "stage1.0.mlp.fc2_conv/q_bias.bin",
+      "q_bias_txt": "stage1.0.mlp.fc2_conv/q_bias.txt",
+      "q_bias_bytes": 192,
+      "activation_params_txt": "stage1.0.mlp.fc2_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage1.0.mlp.fc2_lif",
+      "rescale_files": {
+        "m0": "stage1.0.mlp.fc2_conv/rescale_m0.bin",
+        "shift_n": "stage1.0.mlp.fc2_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage1.0.mlp.fc2_conv/rescale_m0.txt",
+        "shift_n_txt": "stage1.0.mlp.fc2_conv/rescale_shift.txt"
+      }
+    },
+    "stage1.0.tssa.k_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "q_weight_file": "stage1.0.tssa.k_conv/q_weight.bin",
+      "q_weight_txt": "stage1.0.tssa.k_conv/q_weight.txt",
+      "q_weight_bytes": 2304,
+      "q_bias_file": "stage1.0.tssa.k_conv/q_bias.bin",
+      "q_bias_txt": "stage1.0.tssa.k_conv/q_bias.txt",
+      "q_bias_bytes": 192,
+      "activation_params_txt": "stage1.0.tssa.k_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage1.0.tssa.k_lif",
+      "rescale_files": {
+        "m0": "stage1.0.tssa.k_conv/rescale_m0.bin",
+        "shift_n": "stage1.0.tssa.k_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage1.0.tssa.k_conv/rescale_m0.txt",
+        "shift_n_txt": "stage1.0.tssa.k_conv/rescale_shift.txt"
+      }
+    },
+    "stage1.0.tssa.proj_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "q_weight_file": "stage1.0.tssa.proj_conv/q_weight.bin",
+      "q_weight_txt": "stage1.0.tssa.proj_conv/q_weight.txt",
+      "q_weight_bytes": 2304,
+      "q_bias_file": "stage1.0.tssa.proj_conv/q_bias.bin",
+      "q_bias_txt": "stage1.0.tssa.proj_conv/q_bias.txt",
+      "q_bias_bytes": 192,
+      "activation_params_txt": "stage1.0.tssa.proj_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage1.0.tssa.proj_lif",
+      "rescale_files": {
+        "m0": "stage1.0.tssa.proj_conv/rescale_m0.bin",
+        "shift_n": "stage1.0.tssa.proj_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage1.0.tssa.proj_conv/rescale_m0.txt",
+        "shift_n_txt": "stage1.0.tssa.proj_conv/rescale_shift.txt"
+      }
+    },
+    "stage1.0.tssa.q_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "q_weight_file": "stage1.0.tssa.q_conv/q_weight.bin",
+      "q_weight_txt": "stage1.0.tssa.q_conv/q_weight.txt",
+      "q_weight_bytes": 2304,
+      "q_bias_file": "stage1.0.tssa.q_conv/q_bias.bin",
+      "q_bias_txt": "stage1.0.tssa.q_conv/q_bias.txt",
+      "q_bias_bytes": 192,
+      "activation_params_txt": "stage1.0.tssa.q_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage1.0.tssa.q_lif",
+      "rescale_files": {
+        "m0": "stage1.0.tssa.q_conv/rescale_m0.bin",
+        "shift_n": "stage1.0.tssa.q_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage1.0.tssa.q_conv/rescale_m0.txt",
+        "shift_n_txt": "stage1.0.tssa.q_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.0.mlp.fc1_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        240,
+        96,
+        1,
+        1
+      ],
+      "q_weight_file": "stage2.0.mlp.fc1_conv/q_weight.bin",
+      "q_weight_txt": "stage2.0.mlp.fc1_conv/q_weight.txt",
+      "q_weight_bytes": 23040,
+      "q_bias_file": "stage2.0.mlp.fc1_conv/q_bias.bin",
+      "q_bias_txt": "stage2.0.mlp.fc1_conv/q_bias.txt",
+      "q_bias_bytes": 960,
+      "activation_params_txt": "stage2.0.mlp.fc1_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.0.mlp.fc1_lif",
+      "rescale_files": {
+        "m0": "stage2.0.mlp.fc1_conv/rescale_m0.bin",
+        "shift_n": "stage2.0.mlp.fc1_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.0.mlp.fc1_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.0.mlp.fc1_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.0.mlp.fc2_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        240,
+        1,
+        1
+      ],
+      "q_weight_file": "stage2.0.mlp.fc2_conv/q_weight.bin",
+      "q_weight_txt": "stage2.0.mlp.fc2_conv/q_weight.txt",
+      "q_weight_bytes": 23040,
+      "q_bias_file": "stage2.0.mlp.fc2_conv/q_bias.bin",
+      "q_bias_txt": "stage2.0.mlp.fc2_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "stage2.0.mlp.fc2_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.0.mlp.fc2_lif",
+      "rescale_files": {
+        "m0": "stage2.0.mlp.fc2_conv/rescale_m0.bin",
+        "shift_n": "stage2.0.mlp.fc2_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.0.mlp.fc2_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.0.mlp.fc2_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.0.tssa.k_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "q_weight_file": "stage2.0.tssa.k_conv/q_weight.bin",
+      "q_weight_txt": "stage2.0.tssa.k_conv/q_weight.txt",
+      "q_weight_bytes": 9216,
+      "q_bias_file": "stage2.0.tssa.k_conv/q_bias.bin",
+      "q_bias_txt": "stage2.0.tssa.k_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "stage2.0.tssa.k_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.0.tssa.k_lif",
+      "rescale_files": {
+        "m0": "stage2.0.tssa.k_conv/rescale_m0.bin",
+        "shift_n": "stage2.0.tssa.k_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.0.tssa.k_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.0.tssa.k_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.0.tssa.proj_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "q_weight_file": "stage2.0.tssa.proj_conv/q_weight.bin",
+      "q_weight_txt": "stage2.0.tssa.proj_conv/q_weight.txt",
+      "q_weight_bytes": 9216,
+      "q_bias_file": "stage2.0.tssa.proj_conv/q_bias.bin",
+      "q_bias_txt": "stage2.0.tssa.proj_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "stage2.0.tssa.proj_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.0.tssa.proj_lif",
+      "rescale_files": {
+        "m0": "stage2.0.tssa.proj_conv/rescale_m0.bin",
+        "shift_n": "stage2.0.tssa.proj_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.0.tssa.proj_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.0.tssa.proj_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.0.tssa.q_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "q_weight_file": "stage2.0.tssa.q_conv/q_weight.bin",
+      "q_weight_txt": "stage2.0.tssa.q_conv/q_weight.txt",
+      "q_weight_bytes": 9216,
+      "q_bias_file": "stage2.0.tssa.q_conv/q_bias.bin",
+      "q_bias_txt": "stage2.0.tssa.q_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "stage2.0.tssa.q_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.0.tssa.q_lif",
+      "rescale_files": {
+        "m0": "stage2.0.tssa.q_conv/rescale_m0.bin",
+        "shift_n": "stage2.0.tssa.q_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.0.tssa.q_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.0.tssa.q_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.1.mlp.fc1_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        240,
+        96,
+        1,
+        1
+      ],
+      "q_weight_file": "stage2.1.mlp.fc1_conv/q_weight.bin",
+      "q_weight_txt": "stage2.1.mlp.fc1_conv/q_weight.txt",
+      "q_weight_bytes": 23040,
+      "q_bias_file": "stage2.1.mlp.fc1_conv/q_bias.bin",
+      "q_bias_txt": "stage2.1.mlp.fc1_conv/q_bias.txt",
+      "q_bias_bytes": 960,
+      "activation_params_txt": "stage2.1.mlp.fc1_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.1.mlp.fc1_lif",
+      "rescale_files": {
+        "m0": "stage2.1.mlp.fc1_conv/rescale_m0.bin",
+        "shift_n": "stage2.1.mlp.fc1_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.1.mlp.fc1_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.1.mlp.fc1_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.1.mlp.fc2_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        240,
+        1,
+        1
+      ],
+      "q_weight_file": "stage2.1.mlp.fc2_conv/q_weight.bin",
+      "q_weight_txt": "stage2.1.mlp.fc2_conv/q_weight.txt",
+      "q_weight_bytes": 23040,
+      "q_bias_file": "stage2.1.mlp.fc2_conv/q_bias.bin",
+      "q_bias_txt": "stage2.1.mlp.fc2_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "stage2.1.mlp.fc2_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.1.mlp.fc2_lif",
+      "rescale_files": {
+        "m0": "stage2.1.mlp.fc2_conv/rescale_m0.bin",
+        "shift_n": "stage2.1.mlp.fc2_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.1.mlp.fc2_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.1.mlp.fc2_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.1.tssa.k_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "q_weight_file": "stage2.1.tssa.k_conv/q_weight.bin",
+      "q_weight_txt": "stage2.1.tssa.k_conv/q_weight.txt",
+      "q_weight_bytes": 9216,
+      "q_bias_file": "stage2.1.tssa.k_conv/q_bias.bin",
+      "q_bias_txt": "stage2.1.tssa.k_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "stage2.1.tssa.k_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.1.tssa.k_lif",
+      "rescale_files": {
+        "m0": "stage2.1.tssa.k_conv/rescale_m0.bin",
+        "shift_n": "stage2.1.tssa.k_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.1.tssa.k_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.1.tssa.k_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.1.tssa.proj_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "q_weight_file": "stage2.1.tssa.proj_conv/q_weight.bin",
+      "q_weight_txt": "stage2.1.tssa.proj_conv/q_weight.txt",
+      "q_weight_bytes": 9216,
+      "q_bias_file": "stage2.1.tssa.proj_conv/q_bias.bin",
+      "q_bias_txt": "stage2.1.tssa.proj_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "stage2.1.tssa.proj_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.1.tssa.proj_lif",
+      "rescale_files": {
+        "m0": "stage2.1.tssa.proj_conv/rescale_m0.bin",
+        "shift_n": "stage2.1.tssa.proj_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.1.tssa.proj_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.1.tssa.proj_conv/rescale_shift.txt"
+      }
+    },
+    "stage2.1.tssa.q_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "q_weight_file": "stage2.1.tssa.q_conv/q_weight.bin",
+      "q_weight_txt": "stage2.1.tssa.q_conv/q_weight.txt",
+      "q_weight_bytes": 9216,
+      "q_bias_file": "stage2.1.tssa.q_conv/q_bias.bin",
+      "q_bias_txt": "stage2.1.tssa.q_conv/q_bias.txt",
+      "q_bias_bytes": 384,
+      "activation_params_txt": "stage2.1.tssa.q_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage2.1.tssa.q_lif",
+      "rescale_files": {
+        "m0": "stage2.1.tssa.q_conv/rescale_m0.bin",
+        "shift_n": "stage2.1.tssa.q_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage2.1.tssa.q_conv/rescale_m0.txt",
+        "shift_n_txt": "stage2.1.tssa.q_conv/rescale_shift.txt"
+      }
+    },
+    "stage3.0.attn.k_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "q_weight_file": "stage3.0.attn.k_conv/q_weight.bin",
+      "q_weight_txt": "stage3.0.attn.k_conv/q_weight.txt",
+      "q_weight_bytes": 36864,
+      "q_bias_file": "stage3.0.attn.k_conv/q_bias.bin",
+      "q_bias_txt": "stage3.0.attn.k_conv/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "stage3.0.attn.k_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage3.0.attn.k_lif",
+      "rescale_files": {
+        "m0": "stage3.0.attn.k_conv/rescale_m0.bin",
+        "shift_n": "stage3.0.attn.k_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage3.0.attn.k_conv/rescale_m0.txt",
+        "shift_n_txt": "stage3.0.attn.k_conv/rescale_shift.txt"
+      }
+    },
+    "stage3.0.attn.proj_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "q_weight_file": "stage3.0.attn.proj_conv/q_weight.bin",
+      "q_weight_txt": "stage3.0.attn.proj_conv/q_weight.txt",
+      "q_weight_bytes": 36864,
+      "q_bias_file": "stage3.0.attn.proj_conv/q_bias.bin",
+      "q_bias_txt": "stage3.0.attn.proj_conv/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "stage3.0.attn.proj_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage3.0.attn.proj_lif",
+      "rescale_files": {
+        "m0": "stage3.0.attn.proj_conv/rescale_m0.bin",
+        "shift_n": "stage3.0.attn.proj_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage3.0.attn.proj_conv/rescale_m0.txt",
+        "shift_n_txt": "stage3.0.attn.proj_conv/rescale_shift.txt"
+      }
+    },
+    "stage3.0.attn.q_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "q_weight_file": "stage3.0.attn.q_conv/q_weight.bin",
+      "q_weight_txt": "stage3.0.attn.q_conv/q_weight.txt",
+      "q_weight_bytes": 36864,
+      "q_bias_file": "stage3.0.attn.q_conv/q_bias.bin",
+      "q_bias_txt": "stage3.0.attn.q_conv/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "stage3.0.attn.q_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage3.0.attn.q_lif",
+      "rescale_files": {
+        "m0": "stage3.0.attn.q_conv/rescale_m0.bin",
+        "shift_n": "stage3.0.attn.q_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage3.0.attn.q_conv/rescale_m0.txt",
+        "shift_n_txt": "stage3.0.attn.q_conv/rescale_shift.txt"
+      }
+    },
+    "stage3.0.attn.v_conv": {
+      "op_type": "Conv1d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "q_weight_file": "stage3.0.attn.v_conv/q_weight.bin",
+      "q_weight_txt": "stage3.0.attn.v_conv/q_weight.txt",
+      "q_weight_bytes": 36864,
+      "q_bias_file": "stage3.0.attn.v_conv/q_bias.bin",
+      "q_bias_txt": "stage3.0.attn.v_conv/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "stage3.0.attn.v_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage3.0.attn.v_lif",
+      "rescale_files": {
+        "m0": "stage3.0.attn.v_conv/rescale_m0.bin",
+        "shift_n": "stage3.0.attn.v_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage3.0.attn.v_conv/rescale_m0.txt",
+        "shift_n_txt": "stage3.0.attn.v_conv/rescale_shift.txt"
+      }
+    },
+    "stage3.0.mlp.fc1_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_channel",
+      "bits": 8,
+      "shape": [
+        480,
+        192,
+        1,
+        1
+      ],
+      "q_weight_file": "stage3.0.mlp.fc1_conv/q_weight.bin",
+      "q_weight_txt": "stage3.0.mlp.fc1_conv/q_weight.txt",
+      "q_weight_bytes": 92160,
+      "q_bias_file": "stage3.0.mlp.fc1_conv/q_bias.bin",
+      "q_bias_txt": "stage3.0.mlp.fc1_conv/q_bias.txt",
+      "q_bias_bytes": 1920,
+      "activation_params_txt": "stage3.0.mlp.fc1_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": false,
+      "out_target_lif": "stage3.0.mlp.fc1_lif",
+      "rescale_files": {
+        "m0": "stage3.0.mlp.fc1_conv/rescale_m0.bin",
+        "shift_n": "stage3.0.mlp.fc1_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage3.0.mlp.fc1_conv/rescale_m0.txt",
+        "shift_n_txt": "stage3.0.mlp.fc1_conv/rescale_shift.txt"
+      }
+    },
+    "stage3.0.mlp.fc2_conv": {
+      "op_type": "Conv2d",
+      "input_type": "spike",
+      "granularity": "per_tensor",
+      "bits": 8,
+      "shape": [
+        192,
+        480,
+        1,
+        1
+      ],
+      "q_weight_file": "stage3.0.mlp.fc2_conv/q_weight.bin",
+      "q_weight_txt": "stage3.0.mlp.fc2_conv/q_weight.txt",
+      "q_weight_bytes": 92160,
+      "q_bias_file": "stage3.0.mlp.fc2_conv/q_bias.bin",
+      "q_bias_txt": "stage3.0.mlp.fc2_conv/q_bias.txt",
+      "q_bias_bytes": 768,
+      "activation_params_txt": "stage3.0.mlp.fc2_conv/activation_params.txt",
+      "zx": 0,
+      "zy": 0,
+      "x_unsigned": true,
+      "x_bits": 4,
+      "y_bits": 16,
+      "has_padding_zp_offset": false,
+      "identity_rescale": true,
+      "out_target_lif": "stage3.0.mlp.fc2_lif",
+      "rescale_files": {
+        "m0": "stage3.0.mlp.fc2_conv/rescale_m0.bin",
+        "shift_n": "stage3.0.mlp.fc2_conv/rescale_shift.bin"
+      },
+      "rescale_txt_files": {
+        "m0_txt": "stage3.0.mlp.fc2_conv/rescale_m0.txt",
+        "shift_n_txt": "stage3.0.mlp.fc2_conv/rescale_shift.txt"
+      }
+    }
+  },
+  "prompts": {
+    "model.prompt": {
+      "shape": [
+        192
+      ],
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "scale": 0.02360984869301319,
+      "frac_bits": null,
+      "q_tensor_file": "model.prompt/q_tensor.bin",
+      "q_tensor_txt": "model.prompt/q_tensor.txt",
+      "bytes": 192
+    },
+    "model.prompt_2": {
+      "shape": [
+        192
+      ],
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "scale": 0.025255639106035233,
+      "frac_bits": null,
+      "q_tensor_file": "model.prompt_2/q_tensor.bin",
+      "q_tensor_txt": "model.prompt_2/q_tensor.txt",
+      "bytes": 192
+    }
+  },
+  "lif_params_file": "lif_params.json",
+  "lif_params_txt": "lif_params.txt"
+}

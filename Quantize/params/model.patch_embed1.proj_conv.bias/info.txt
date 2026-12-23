@@ -1,0 +1,12 @@
+Name: model.patch_embed1.proj_conv.bias
+Shape: (24,)
+Number of parameters: 24
+Smallest parameter: -0.3944612443447113
+Biggest parameter: 1.5199511051177979
+Datatype: float32
+Fused BatchNorm: model_patch_embed1_proj_bn_BatchNormalization_BatchNormalization
+
+Values:
+[ 1.2030194 ,  0.93699014,  0.30746305,  0.7827015 ,  1.2690204 ,  1.0968403 ,  0.14892402, -0.08675742,  1.4404143 ,
+  1.5010641 ,  0.4598642 ,  1.4819311 ,  0.8007904 ,  0.8452169 ,  0.20146567,  0.86929023,  1.5199511 ,  1.0369109 ,
+  0.9341185 ,  1.3412368 , -0.39446124,  1.4851321 , -0.19950697,  0.8527346 ]

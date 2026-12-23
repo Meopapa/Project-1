@@ -1,0 +1,17 @@
+Name: model.patch_embed1.proj_conv.rescale_m0
+Shape: (24,)
+Number of parameters: 24
+Smallest parameter: 1092779214
+Biggest parameter: 2139753886
+Datatype: int32
+Quantization Parameters:
+  mode: linear
+  formula: M = (S_W * S_X) / S_out = 2^(-n) * (M0 / 2^31)
+  granularity: per_channel
+  identity_rescale: False
+  output_scale (S_out): 0.001953125
+
+Values:
+[2139753886, 1329744096, 1249786622, 2034278566, 1856454859, 1938657952, 1211176510, 1235425692, 1615909791, 1941601592,
+ 1799584677, 1795444917, 1097697882, 1092779214, 1165708887, 1439520440, 1877232672, 1662971587, 1653893235, 1437944913,
+ 1533968775, 1494783421, 1310735345, 1710068122]

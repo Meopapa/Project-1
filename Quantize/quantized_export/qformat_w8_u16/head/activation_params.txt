@@ -1,0 +1,29 @@
+Name: model.head.activations
+Op type: Linear
+Input type: continuous
+Mode: qformat
+
+Input Activation Parameters:
+  bits: 8
+  unsigned: True
+  symmetric: False
+  scale (S_X): 0.00390625
+  zero_point (Z_X): 0
+  frac_bits (f_X): 8
+  r_min: 0.0
+  r_max: 0.8888165950775146
+  obs_min: 0.011479591019451618
+  obs_max: 1.024234652519226
+
+Output Activation / Membrane Parameters:
+  target: logits (head)
+  bits: 8
+  unsigned: False
+  symmetric: False
+  scale (S_Y): 0.03125
+  zero_point (Z_Y): -17
+  frac_bits (f_Y): 5
+  r_min: -3.477293014526367
+  r_max: 2.9539928436279297
+  obs_min: -3.477293014526367
+  obs_max: 3.025273323059082

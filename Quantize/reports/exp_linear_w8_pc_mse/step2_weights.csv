@@ -1,0 +1,36 @@
+name,op_type,shape,granularity,channel_ratio,scale_min,scale_max,frac_bits_first,mse,sqnr_db
+decoder.0.0.decoder_linear,Linear,"[192, 192]",per_channel,26.324,1.990821e-03,5.214383e-02,,3.104711e-05,43.25
+head,Linear,"[7, 192]",per_channel,1.489,2.773753e-03,4.109235e-03,,1.073992e-06,43.79
+patch_embed1.proj1_conv,Conv2d,"[48, 24, 3, 3]",per_channel,13.739,3.246247e-04,4.415380e-03,,5.370728e-07,42.47
+patch_embed1.proj2_conv,Conv2d,"[48, 48, 3, 3]",per_channel,2.906,1.547341e-03,4.452185e-03,,5.471893e-07,42.33
+patch_embed1.proj_conv,Conv2d,"[24, 3, 3, 3]",per_channel,6.255,1.689144e-03,1.061867e-02,,3.421102e-06,48.20
+patch_embed1.proj_res_conv,Conv2d,"[48, 24, 1, 1]",per_channel,3.742,5.153841e-03,1.928800e-02,,5.815933e-06,45.57
+patch_embed2.proj3_conv,Conv2d,"[96, 48, 3, 3]",per_channel,2.477,6.669784e-04,1.669118e-03,,1.123937e-07,42.59
+patch_embed2.proj4_conv,Conv2d,"[96, 96, 3, 3]",per_channel,2.280,1.265740e-03,2.929667e-03,,3.339003e-07,41.79
+patch_embed2.proj_res_conv,Conv2d,"[96, 48, 1, 1]",per_channel,6.268,1.286550e-03,8.078352e-03,,8.979544e-07,44.67
+patch_embed3.proj3_conv,Conv2d,"[192, 96, 3, 3]",per_channel,2.539,6.200036e-04,1.566342e-03,,8.140267e-08,41.86
+patch_embed3.proj4_conv,Conv2d,"[192, 192, 3, 3]",per_channel,3.563,1.137080e-03,4.030628e-03,,2.443201e-07,40.59
+patch_embed3.proj_res_conv,Conv2d,"[192, 96, 1, 1]",per_channel,4.870,8.895015e-04,4.332190e-03,,3.177416e-07,43.78
+stage1.0.mlp.fc1_conv,Conv2d,"[120, 48, 1, 1]",per_channel,6.023,1.589085e-03,9.456215e-03,,2.066811e-06,44.45
+stage1.0.mlp.fc2_conv,Conv2d,"[48, 120, 1, 1]",per_channel,4.805,1.612657e-03,7.709530e-03,,1.179814e-06,43.28
+stage1.0.tssa.k_conv,Conv1d,"[48, 48, 1]",per_channel,4.600,1.781333e-03,8.152385e-03,,1.359746e-06,44.53
+stage1.0.tssa.proj_conv,Conv1d,"[48, 48, 1]",per_channel,3.861,4.107082e-03,1.585850e-02,,6.702263e-06,45.30
+stage1.0.tssa.q_conv,Conv1d,"[48, 48, 1]",per_channel,3.120,2.022173e-03,6.245758e-03,,1.371086e-06,44.81
+stage2.0.mlp.fc1_conv,Conv2d,"[240, 96, 1, 1]",per_channel,5.852,1.812987e-03,1.071594e-02,,2.036159e-06,43.61
+stage2.0.mlp.fc2_conv,Conv2d,"[96, 240, 1, 1]",per_channel,3.819,1.763520e-03,6.808938e-03,,1.541192e-06,42.97
+stage2.0.tssa.k_conv,Conv1d,"[96, 96, 1]",per_channel,5.286,1.834608e-03,9.600536e-03,,2.037361e-06,43.89
+stage2.0.tssa.proj_conv,Conv1d,"[96, 96, 1]",per_channel,3.244,4.210063e-03,1.372045e-02,,6.131415e-06,44.40
+stage2.0.tssa.q_conv,Conv1d,"[96, 96, 1]",per_channel,3.054,2.797497e-03,8.543725e-03,,1.932321e-06,43.97
+stage2.1.mlp.fc1_conv,Conv2d,"[240, 96, 1, 1]",per_channel,4.666,1.380406e-03,6.441095e-03,,1.022099e-06,43.99
+stage2.1.mlp.fc2_conv,Conv2d,"[96, 240, 1, 1]",per_channel,3.220,1.825900e-03,5.939309e-03,,9.633713e-07,43.12
+stage2.1.tssa.k_conv,Conv1d,"[96, 96, 1]",per_channel,3.947,1.836647e-03,7.248974e-03,,1.009133e-06,43.72
+stage2.1.tssa.proj_conv,Conv1d,"[96, 96, 1]",per_channel,3.646,4.407069e-03,1.598967e-02,,8.078476e-06,44.42
+stage2.1.tssa.q_conv,Conv1d,"[96, 96, 1]",per_channel,3.291,1.805123e-03,6.000903e-03,,9.787649e-07,43.90
+stage3.0.attn.k_conv,Conv1d,"[192, 192, 1]",per_channel,3.662,3.533275e-03,1.293805e-02,,3.163008e-06,42.56
+stage3.0.attn.proj_conv,Conv1d,"[192, 192, 1]",per_channel,8.606,1.671598e-03,1.438609e-02,,1.669844e-06,42.23
+stage3.0.attn.q_conv,Conv1d,"[192, 192, 1]",per_channel,2.531,3.621391e-03,9.029029e-03,,2.372302e-06,41.93
+stage3.0.attn.v_conv,Conv1d,"[192, 192, 1]",per_channel,2.591,4.215388e-03,1.108907e-02,,3.619620e-06,43.12
+stage3.0.mlp.fc1_conv,Conv2d,"[480, 192, 1, 1]",per_channel,15.562,7.187855e-04,1.112921e-02,,9.331546e-07,41.34
+stage3.0.mlp.fc2_conv,Conv2d,"[192, 480, 1, 1]",per_channel,3.959,4.948444e-03,1.939576e-02,,8.200017e-06,37.80
+model.prompt,PromptVector,[192],per_tensor,1.000,2.349180e-02,2.349180e-02,,4.297485e-05,43.47
+model.prompt_2,PromptVector,[192],per_tensor,1.000,2.525564e-02,2.525564e-02,,4.760674e-05,43.24

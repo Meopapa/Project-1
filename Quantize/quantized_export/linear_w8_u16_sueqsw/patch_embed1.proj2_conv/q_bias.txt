@@ -1,0 +1,18 @@
+Name: model.patch_embed1.proj2_conv.bias
+Shape: (48,)
+Number of parameters: 48
+Smallest parameter: -710
+Biggest parameter: 694
+Datatype: int32
+Quantization Parameters:
+  mode: linear
+  bias_scale (S_b = S_W * S_X): 0.004092412535101175
+  bias_zero_point (Z_b): 0
+  input_scale (S_X): 1.0
+  input_zero_point (Z_X): 0
+  has_padding_zp_offset: False
+
+Values:
+[  76,  102,  303,  143, -518,  679,  390, -192,  694,   61, -213, -434,   57,  221,  -35,  156,  220,  426,   48, -710,
+ -210, -171,  446, -313,  -89, -327,  196,  397,  300,  334,  104,  389,   11,   42,  379,  204,  119,  428,  578, -309,
+  483,  574,  343,  161, -394, -392,  194,  -98]

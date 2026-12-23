@@ -1,0 +1,20 @@
+Name: model.stage2.0.tssa.q_conv.shift_k
+Shape: (96,)
+Number of parameters: 96
+Smallest parameter: -6
+Biggest parameter: -4
+Datatype: int32
+Quantization Parameters:
+  mode: qformat
+  formula: k = f_W + f_X - f_out (right shift by k bits)
+  granularity: per_channel
+  identity_rescale: False
+  f_X: 0
+  f_out: 12
+  output_scale (S_out): 0.000244140625
+
+Values:
+[-5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -4, -5, -4, -4, -5, -5, -5, -5, -4, -4, -5, -5, -5, -5, -5, -5, -5, -5,
+ -4, -4, -4, -5, -5, -5, -4, -5, -5, -5, -5, -5, -5, -4, -4, -5, -5, -4, -5, -5, -5, -4, -6, -5, -5, -4, -5, -5, -5, -5,
+ -5, -5, -5, -5, -4, -5, -4, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -5, -4, -5, -5, -5, -5, -5, -5,
+ -5, -5, -5, -5, -5, -5]

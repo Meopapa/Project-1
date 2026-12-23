@@ -1,0 +1,9 @@
+Name: model.head.bias
+Shape: (7,)
+Number of parameters: 7
+Smallest parameter: -0.17940908670425415
+Biggest parameter: 0.09736908227205276
+Datatype: float32
+
+Values:
+[ 0.03279674, -0.17560174, -0.17940909, -0.01084964,  0.08239987,  0.09736908,  0.0486033 ]

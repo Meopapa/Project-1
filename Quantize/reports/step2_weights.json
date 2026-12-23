@@ -1,0 +1,1124 @@
+{
+  "layers": {
+    "decoder.0.0.decoder_linear": {
+      "name": "decoder.0.0.decoder_linear",
+      "op_type": "Linear",
+      "shape": [
+        192,
+        192
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 26.3237,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.001990820746868849,
+        "max": 0.052405860275030136,
+        "first": 0.0177678931504488
+      },
+      "frac_bits_summary": null,
+      "mse": 3.277737686618961e-05,
+      "sqnr_db": 43.011,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 192,
+        "selected_method": "auto",
+        "sample_channel_0": {
+          "abs_max": 2.2565224170684814,
+          "percentile": 2.2283677151203194,
+          "kurtosis": 3.4201663930567765,
+          "abs_max_over_p": 1.0126346750390978,
+          "has_outlier": false,
+          "selected_method": "none"
+        },
+        "min_scale": 0.001990820746868849,
+        "max_scale": 0.052405860275030136
+      }
+    },
+    "head": {
+      "name": "head",
+      "op_type": "Linear",
+      "shape": [
+        7,
+        192
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 1.489,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.004150743130594492,
+        "max": 0.004150743130594492,
+        "first": 0.004150743130594492
+      },
+      "frac_bits_summary": null,
+      "mse": 1.4598160290773864e-06,
+      "sqnr_db": 42.452,
+      "diagnostics": {
+        "abs_max": 0.5271443724632263,
+        "percentile": 0.5122856301665328,
+        "kurtosis": 2.860176999836959,
+        "abs_max_over_p": 1.02900480009924,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "patch_embed1.proj1_conv": {
+      "name": "patch_embed1.proj1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        48,
+        24,
+        3,
+        3
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 13.7389,
+      "scale_summary": {
+        "count": 48,
+        "min": 0.0003246247360948473,
+        "max": 0.0044599794782698154,
+        "first": 0.0026441204827278852
+      },
+      "frac_bits_summary": null,
+      "mse": 5.616908385054941e-07,
+      "sqnr_db": 42.275,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 48,
+        "selected_method": "auto",
+        "sample_channel_0": {
+          "abs_max": 0.3358033001422882,
+          "percentile": 0.3294413965940483,
+          "kurtosis": 3.518236770553128,
+          "abs_max_over_p": 1.019311184368488,
+          "has_outlier": false,
+          "selected_method": "none"
+        },
+        "min_scale": 0.0003246247360948473,
+        "max_scale": 0.0044599794782698154
+      }
+    },
+    "patch_embed1.proj2_conv": {
+      "name": "patch_embed1.proj2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        48,
+        48,
+        3,
+        3
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.9064,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.004092412535101175,
+        "max": 0.004092412535101175,
+        "first": 0.004092412535101175
+      },
+      "frac_bits_summary": null,
+      "mse": 1.4922790376072726e-06,
+      "sqnr_db": 37.977,
+      "diagnostics": {
+        "abs_max": 0.5711389183998108,
+        "percentile": 0.3591964583099041,
+        "kurtosis": 3.6393690617428187,
+        "abs_max_over_p": 1.590046074193329,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "patch_embed1.proj_conv": {
+      "name": "patch_embed1.proj_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        24,
+        3,
+        3,
+        3
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 6.255,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.010618668980896473,
+        "max": 0.010618668980896473,
+        "first": 0.010618668980896473
+      },
+      "frac_bits_summary": null,
+      "mse": 9.127986879016162e-06,
+      "sqnr_db": 43.937,
+      "diagnostics": {
+        "abs_max": 1.3485709428787231,
+        "percentile": 1.330088353395464,
+        "kurtosis": 3.19851718185585,
+        "abs_max_over_p": 1.0138957607109909,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "patch_embed1.proj_res_conv": {
+      "name": "patch_embed1.proj_res_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        48,
+        24,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.7425,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.018998682498931885,
+        "max": 0.018998682498931885,
+        "first": 0.018998682498931885
+      },
+      "frac_bits_summary": null,
+      "mse": 2.9388421546099565e-05,
+      "sqnr_db": 38.538,
+      "diagnostics": {
+        "abs_max": 2.4495763778686523,
+        "percentile": 1.5394428069591624,
+        "kurtosis": 3.886270156317451,
+        "abs_max_over_p": 1.5912097330249395,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "patch_embed2.proj3_conv": {
+      "name": "patch_embed2.proj3_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        48,
+        3,
+        3
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.4774,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.001543304999358952,
+        "max": 0.001543304999358952,
+        "first": 0.001543304999358952
+      },
+      "frac_bits_summary": null,
+      "mse": 2.1010308063558344e-07,
+      "sqnr_db": 39.871,
+      "diagnostics": {
+        "abs_max": 0.2130431979894638,
+        "percentile": 0.16635039374232397,
+        "kurtosis": 3.3175481736896204,
+        "abs_max_over_p": 1.2806894723643805,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "patch_embed2.proj4_conv": {
+      "name": "patch_embed2.proj4_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        96,
+        3,
+        3
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.2799,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.0025341615546494722,
+        "max": 0.0025341615546494722,
+        "first": 0.0025341615546494722
+      },
+      "frac_bits_summary": null,
+      "mse": 5.847047500475593e-07,
+      "sqnr_db": 39.352,
+      "diagnostics": {
+        "abs_max": 0.3720676600933075,
+        "percentile": 0.2659102560281788,
+        "kurtosis": 3.4765895395508535,
+        "abs_max_over_p": 1.3992226762922566,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "patch_embed2.proj_res_conv": {
+      "name": "patch_embed2.proj_res_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        48,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 6.2676,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.007916784845292568,
+        "max": 0.007916784845292568,
+        "first": 0.007916784845292568
+      },
+      "frac_bits_summary": null,
+      "mse": 5.190921454525607e-06,
+      "sqnr_db": 37.055,
+      "diagnostics": {
+        "abs_max": 1.0259506702423096,
+        "percentile": 0.7387852612734152,
+        "kurtosis": 4.998149786152429,
+        "abs_max_over_p": 1.3886994286728442,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "patch_embed3.proj3_conv": {
+      "name": "patch_embed3.proj3_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        192,
+        96,
+        3,
+        3
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.5392,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.001256254268810153,
+        "max": 0.001256254268810153,
+        "first": 0.001256254268810153
+      },
+      "frac_bits_summary": null,
+      "mse": 1.5082969531928577e-07,
+      "sqnr_db": 39.178,
+      "diagnostics": {
+        "abs_max": 0.20195479691028595,
+        "percentile": 0.12815321530401713,
+        "kurtosis": 3.2355357029070957,
+        "abs_max_over_p": 1.5758855244575,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "patch_embed3.proj4_conv": {
+      "name": "patch_embed3.proj4_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        192,
+        192,
+        3,
+        3
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.5628,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.002755633322522044,
+        "max": 0.002755633322522044,
+        "first": 0.002755633322522044
+      },
+      "frac_bits_summary": null,
+      "mse": 8.13459306261215e-07,
+      "sqnr_db": 35.361,
+      "diagnostics": {
+        "abs_max": 0.522336483001709,
+        "percentile": 0.1979692377150064,
+        "kurtosis": 3.5672154522895254,
+        "abs_max_over_p": 2.638472972016273,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "patch_embed3.proj_res_conv": {
+      "name": "patch_embed3.proj_res_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        192,
+        96,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 4.8704,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.003918563947081566,
+        "max": 0.003918563947081566,
+        "first": 0.003918563947081566
+      },
+      "frac_bits_summary": null,
+      "mse": 1.4220337208825548e-06,
+      "sqnr_db": 37.273,
+      "diagnostics": {
+        "abs_max": 0.5529528856277466,
+        "percentile": 0.3487923190593744,
+        "kurtosis": 3.6337613595654057,
+        "abs_max_over_p": 1.5853356149554951,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage1.0.mlp.fc1_conv": {
+      "name": "stage1.0.mlp.fc1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        120,
+        48,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 6.0227,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.009570552036166191,
+        "max": 0.009570552036166191,
+        "first": 0.009570552036166191
+      },
+      "frac_bits_summary": null,
+      "mse": 7.5454445845204236e-06,
+      "sqnr_db": 38.831,
+      "diagnostics": {
+        "abs_max": 1.2154600620269775,
+        "percentile": 1.0099921683073356,
+        "kurtosis": 4.1528323814675066,
+        "abs_max_over_p": 1.2034351356050506,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "stage1.0.mlp.fc2_conv": {
+      "name": "stage1.0.mlp.fc2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        48,
+        120,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 4.8047,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.0074770813807845116,
+        "max": 0.0074770813807845116,
+        "first": 0.0074770813807845116
+      },
+      "frac_bits_summary": null,
+      "mse": 4.799073502745764e-06,
+      "sqnr_db": 37.183,
+      "diagnostics": {
+        "abs_max": 0.9840304255485535,
+        "percentile": 0.6898813085556081,
+        "kurtosis": 4.6353730353054186,
+        "abs_max_over_p": 1.4263764119204794,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage1.0.tssa.k_conv": {
+      "name": "stage1.0.tssa.k_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 4.5996,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.00819335225969553,
+        "max": 0.00819335225969553,
+        "first": 0.00819335225969553
+      },
+      "frac_bits_summary": null,
+      "mse": 5.623736808089678e-06,
+      "sqnr_db": 38.364,
+      "diagnostics": {
+        "abs_max": 1.040555715560913,
+        "percentile": 0.9285691570639649,
+        "kurtosis": 4.631784014906951,
+        "abs_max_over_p": 1.1206012041699054,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "stage1.0.tssa.proj_conv": {
+      "name": "stage1.0.tssa.proj_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.8613,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.016018690541386604,
+        "max": 0.016018690541386604,
+        "first": 0.016018690541386604
+      },
+      "frac_bits_summary": null,
+      "mse": 2.1819348206319975e-05,
+      "sqnr_db": 40.172,
+      "diagnostics": {
+        "abs_max": 2.0343737602233887,
+        "percentile": 1.9603267288208226,
+        "kurtosis": 4.009809722196878,
+        "abs_max_over_p": 1.037772800989714,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "stage1.0.tssa.q_conv": {
+      "name": "stage1.0.tssa.q_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.1198,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.006308847106993198,
+        "max": 0.006308847106993198,
+        "first": 0.006308847106993198
+      },
+      "frac_bits_summary": null,
+      "mse": 3.282201200480542e-06,
+      "sqnr_db": 41.016,
+      "diagnostics": {
+        "abs_max": 0.8012235760688782,
+        "percentile": 0.7175522544384059,
+        "kurtosis": 3.41625275497815,
+        "abs_max_over_p": 1.1166065901304398,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "stage2.0.mlp.fc1_conv": {
+      "name": "stage2.0.mlp.fc1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        240,
+        96,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 5.8515,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.00943002663552761,
+        "max": 0.00943002663552761,
+        "first": 0.00943002663552761
+      },
+      "frac_bits_summary": null,
+      "mse": 8.477934218154115e-06,
+      "sqnr_db": 37.415,
+      "diagnostics": {
+        "abs_max": 1.360924243927002,
+        "percentile": 0.813531580328962,
+        "kurtosis": 3.5998146671149067,
+        "abs_max_over_p": 1.672859759637966,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage2.0.mlp.fc2_conv": {
+      "name": "stage2.0.mlp.fc2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        240,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.8186,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.006494811736047268,
+        "max": 0.006494811736047268,
+        "first": 0.006494811736047268
+      },
+      "frac_bits_summary": null,
+      "mse": 3.6172890162502513e-06,
+      "sqnr_db": 39.265,
+      "diagnostics": {
+        "abs_max": 0.868253767490387,
+        "percentile": 0.6404537932872865,
+        "kurtosis": 3.388380354643234,
+        "abs_max_over_p": 1.3556852603430782,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage2.0.tssa.k_conv": {
+      "name": "stage2.0.tssa.k_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 5.2859,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.009115660563111305,
+        "max": 0.009115660563111305,
+        "first": 0.009115660563111305
+      },
+      "frac_bits_summary": null,
+      "mse": 7.343467955721912e-06,
+      "sqnr_db": 38.325,
+      "diagnostics": {
+        "abs_max": 1.2315839529037476,
+        "percentile": 0.8448664948344274,
+        "kurtosis": 3.5267049918855937,
+        "abs_max_over_p": 1.4577261146391027,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage2.0.tssa.proj_conv": {
+      "name": "stage2.0.tssa.proj_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.2444,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.013859041035175323,
+        "max": 0.013859041035175323,
+        "first": 0.013859041035175323
+      },
+      "frac_bits_summary": null,
+      "mse": 1.604633622796152e-05,
+      "sqnr_db": 40.224,
+      "diagnostics": {
+        "abs_max": 1.7600982189178467,
+        "percentile": 1.5119521909952311,
+        "kurtosis": 3.4817368672310702,
+        "abs_max_over_p": 1.1641229328549572,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "stage2.0.tssa.q_conv": {
+      "name": "stage2.0.tssa.q_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.0541,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.008157324977219105,
+        "max": 0.008157324977219105,
+        "first": 0.008157324977219105
+      },
+      "frac_bits_summary": null,
+      "mse": 5.698573909821772e-06,
+      "sqnr_db": 39.276,
+      "diagnostics": {
+        "abs_max": 1.090505599975586,
+        "percentile": 0.7667523151636155,
+        "kurtosis": 3.2819366972224278,
+        "abs_max_over_p": 1.4222397225404992,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage2.1.mlp.fc1_conv": {
+      "name": "stage2.1.mlp.fc1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        240,
+        96,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 4.6656,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.006054629571735859,
+        "max": 0.006054629571735859,
+        "first": 0.006054629571735859
+      },
+      "frac_bits_summary": null,
+      "mse": 3.1522781116028954e-06,
+      "sqnr_db": 39.096,
+      "diagnostics": {
+        "abs_max": 0.8180190920829773,
+        "percentile": 0.5904665449261852,
+        "kurtosis": 3.4072768154457655,
+        "abs_max_over_p": 1.3853775444385907,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage2.1.mlp.fc2_conv": {
+      "name": "stage2.1.mlp.fc2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        240,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.2203,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.005493860226124525,
+        "max": 0.005493860226124525,
+        "first": 0.005493860226124525
+      },
+      "frac_bits_summary": null,
+      "mse": 2.6313273041213197e-06,
+      "sqnr_db": 38.755,
+      "diagnostics": {
+        "abs_max": 0.7542921900749207,
+        "percentile": 0.5109254713654571,
+        "kurtosis": 3.539363211616696,
+        "abs_max_over_p": 1.4763252809828835,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage2.1.tssa.k_conv": {
+      "name": "stage2.1.tssa.k_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.9469,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.006922770291566849,
+        "max": 0.006922770291566849,
+        "first": 0.006922770291566849
+      },
+      "frac_bits_summary": null,
+      "mse": 4.1888647996485635e-06,
+      "sqnr_db": 37.536,
+      "diagnostics": {
+        "abs_max": 0.9206197261810303,
+        "percentile": 0.6099133360385904,
+        "kurtosis": 3.727825908537093,
+        "abs_max_over_p": 1.5094271133018493,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage2.1.tssa.proj_conv": {
+      "name": "stage2.1.tssa.proj_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.6464,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.01607002504169941,
+        "max": 0.01607002504169941,
+        "first": 0.01607002504169941
+      },
+      "frac_bits_summary": null,
+      "mse": 2.1607705472075666e-05,
+      "sqnr_db": 40.143,
+      "diagnostics": {
+        "abs_max": 2.040893077850342,
+        "percentile": 1.7553977972269155,
+        "kurtosis": 3.532235955169256,
+        "abs_max_over_p": 1.162638509102858,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "stage2.1.tssa.q_conv": {
+      "name": "stage2.1.tssa.q_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.2911,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.005760867614299059,
+        "max": 0.005760867614299059,
+        "first": 0.005760867614299059
+      },
+      "frac_bits_summary": null,
+      "mse": 2.824966282522068e-06,
+      "sqnr_db": 39.299,
+      "diagnostics": {
+        "abs_max": 0.7621147632598877,
+        "percentile": 0.5670906436443399,
+        "kurtosis": 3.463680143774431,
+        "abs_max_over_p": 1.3439029047671263,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage3.0.attn.k_conv": {
+      "name": "stage3.0.attn.k_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.6618,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.01196769904345274,
+        "max": 0.01196769904345274,
+        "first": 0.01196769904345274
+      },
+      "frac_bits_summary": null,
+      "mse": 1.2609807410035771e-05,
+      "sqnr_db": 36.554,
+      "diagnostics": {
+        "abs_max": 1.6431326866149902,
+        "percentile": 0.9939677207469941,
+        "kurtosis": 3.9729373936918386,
+        "abs_max_over_p": 1.6531046756529786,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage3.0.attn.proj_conv": {
+      "name": "stage3.0.attn.proj_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 8.6062,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.0125159015879035,
+        "max": 0.0125159015879035,
+        "first": 0.0125159015879035
+      },
+      "frac_bits_summary": null,
+      "mse": 1.488023408273904e-05,
+      "sqnr_db": 32.73,
+      "diagnostics": {
+        "abs_max": 1.8270338773727417,
+        "percentile": 0.7425954299569258,
+        "kurtosis": 4.9948415838532645,
+        "abs_max_over_p": 2.4603354716022405,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage3.0.attn.q_conv": {
+      "name": "stage3.0.attn.q_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.5307,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.008479037322103977,
+        "max": 0.008479037322103977,
+        "first": 0.008479037322103977
+      },
+      "frac_bits_summary": null,
+      "mse": 6.253954008704788e-06,
+      "sqnr_db": 37.718,
+      "diagnostics": {
+        "abs_max": 1.1641489267349243,
+        "percentile": 0.7933500598669065,
+        "kurtosis": 4.149577889626487,
+        "abs_max_over_p": 1.4673836754108565,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage3.0.attn.v_conv": {
+      "name": "stage3.0.attn.v_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.5912,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.010091048665344715,
+        "max": 0.010091048665344715,
+        "first": 0.010091048665344715
+      },
+      "frac_bits_summary": null,
+      "mse": 8.845190576681722e-06,
+      "sqnr_db": 39.238,
+      "diagnostics": {
+        "abs_max": 1.4083112478256226,
+        "percentile": 0.9763004142642053,
+        "kurtosis": 3.3666967067401012,
+        "abs_max_over_p": 1.442497849278293,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    },
+    "stage3.0.mlp.fc1_conv": {
+      "name": "stage3.0.mlp.fc1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        480,
+        192,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 15.5616,
+      "scale_summary": {
+        "count": 480,
+        "min": 0.0007223975262604654,
+        "max": 0.011129211634397507,
+        "first": 0.0033789309673011303
+      },
+      "frac_bits_summary": null,
+      "mse": 9.669209637640882e-07,
+      "sqnr_db": 41.182,
+      "diagnostics": {
+        "outlier_channels": 35,
+        "total_channels": 480,
+        "selected_method": "auto",
+        "sample_channel_0": {
+          "abs_max": 0.42912423610687256,
+          "percentile": 0.41072349521518003,
+          "kurtosis": 3.8132968555802775,
+          "abs_max_over_p": 1.0448007993359432,
+          "has_outlier": false,
+          "selected_method": "none"
+        },
+        "min_scale": 0.0007223975262604654,
+        "max_scale": 0.011129211634397507
+      }
+    },
+    "stage3.0.mlp.fc2_conv": {
+      "name": "stage3.0.mlp.fc2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        192,
+        480,
+        1,
+        1
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.9592,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.01626109704375267,
+        "max": 0.01626109704375267,
+        "first": 0.01626109704375267
+      },
+      "frac_bits_summary": null,
+      "mse": 2.5350187648096757e-05,
+      "sqnr_db": 32.902,
+      "diagnostics": {
+        "abs_max": 2.4881436824798584,
+        "percentile": 1.3518055205345236,
+        "kurtosis": 10.143034047013744,
+        "abs_max_over_p": 1.840607724028239,
+        "has_outlier": true,
+        "selected_method": "mse"
+      }
+    }
+  },
+  "prompts": {
+    "model.prompt": {
+      "name": "model.prompt",
+      "op_type": "PromptVector",
+      "shape": [
+        192
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 1.0,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.02360984869301319,
+        "max": 0.02360984869301319,
+        "first": 0.02360984869301319
+      },
+      "frac_bits_summary": null,
+      "mse": 4.926975332768783e-05,
+      "sqnr_db": 42.88,
+      "diagnostics": {
+        "abs_max": 2.998450756072998,
+        "percentile": 2.9058086266517766,
+        "kurtosis": 2.80053978918315,
+        "abs_max_over_p": 1.0318817036233967,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    },
+    "model.prompt_2": {
+      "name": "model.prompt_2",
+      "op_type": "PromptVector",
+      "shape": [
+        192
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 1.0,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.025255639106035233,
+        "max": 0.025255639106035233,
+        "first": 0.025255639106035233
+      },
+      "frac_bits_summary": null,
+      "mse": 4.760674231871959e-05,
+      "sqnr_db": 43.239,
+      "diagnostics": {
+        "abs_max": 3.2074661254882812,
+        "percentile": 3.122551740407955,
+        "kurtosis": 3.087865093532151,
+        "abs_max_over_p": 1.0271939081045403,
+        "has_outlier": false,
+        "selected_method": "none"
+      }
+    }
+  }
+}

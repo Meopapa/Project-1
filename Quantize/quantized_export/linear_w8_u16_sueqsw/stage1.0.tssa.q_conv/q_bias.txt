@@ -1,0 +1,18 @@
+Name: model.stage1.0.tssa.q_conv.bias
+Shape: (48,)
+Number of parameters: 48
+Smallest parameter: -201
+Biggest parameter: 356
+Datatype: int32
+Quantization Parameters:
+  mode: linear
+  bias_scale (S_b = S_W * S_X): 0.006308847106993198
+  bias_zero_point (Z_b): 0
+  input_scale (S_X): 1.0
+  input_zero_point (Z_X): 0
+  has_padding_zp_offset: False
+
+Values:
+[ -83,  -16, -176,   51,   22,   42, -178, -136, -201, -152, -185,  -31,   65, -163,   80,  107,  117,  117,   26,  -67,
+  -26,  100,  -89,  -99,  272,  325,  321,  285,  356,   73,  -16,  -66,  -82,  -30,  -49,    8,  135,  208,   90,   68,
+  108,   98,  -53,  -88, -136,  -46,   -8, -126]

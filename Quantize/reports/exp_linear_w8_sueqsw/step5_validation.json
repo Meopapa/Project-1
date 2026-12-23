@@ -1,0 +1,11 @@
+{
+  "samples": 3068,
+  "fp32_acc1": 86.6037,
+  "ptq_acc1": 87.06,
+  "drop_acc1": -0.4563,
+  "agreement": 92.764,
+  "cosine_sim": 0.982657,
+  "mse": 0.168911956066103,
+  "max_abs_diff": 3.614492416381836,
+  "recommend_qat": false
+}

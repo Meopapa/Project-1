@@ -1,0 +1,16 @@
+Name: model.patch_embed1.proj1_conv.rescale_shift_n
+Shape: (48,)
+Number of parameters: 48
+Smallest parameter: -5
+Biggest parameter: -1
+Datatype: int32
+Quantization Parameters:
+  mode: linear
+  formula: M = (S_W * S_X) / S_out = 2^(-n) * (M0 / 2^31)
+  granularity: per_channel
+  identity_rescale: False
+  output_scale (S_out): 0.0002652356255482677
+
+Values:
+[-4, -3, -4, -4, -3, -3, -4, -4, -4, -4, -4, -4, -3, -4, -4, -4, -4, -3, -3, -4, -3, -4, -4, -3, -3, -1, -3, -3, -3, -4,
+ -3, -4, -3, -4, -3, -3, -5, -4, -3, -4, -3, -3, -4, -4, -2, -4, -4, -4]

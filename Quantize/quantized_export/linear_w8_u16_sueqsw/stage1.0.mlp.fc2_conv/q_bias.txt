@@ -1,0 +1,18 @@
+Name: model.stage1.0.mlp.fc2_conv.bias
+Shape: (48,)
+Number of parameters: 48
+Smallest parameter: -108
+Biggest parameter: 440
+Datatype: int32
+Quantization Parameters:
+  mode: linear
+  bias_scale (S_b = S_W * S_X): 0.0074770813807845116
+  bias_zero_point (Z_b): 0
+  input_scale (S_X): 1.0
+  input_zero_point (Z_X): 0
+  has_padding_zp_offset: False
+
+Values:
+[  60,  203,   35,  196,  156,   15,  200,   36,   93,  146,   48,  -13,   96,   20,  123,  -44,  -20,  159, -103,  152,
+  -78,  -12,   49,   46,  -34,  163,  104,  170,  124, -108,  152,  110,  440,  102,  142,  126,   39,   34,  250,   41,
+  -65,   89,   -7,  186,   35,    5,   33,  236]

@@ -1,0 +1,17 @@
+Name: model.head.shift_k
+Shape: (7,)
+Number of parameters: 7
+Smallest parameter: 11
+Biggest parameter: 11
+Datatype: int32
+Quantization Parameters:
+  mode: qformat
+  formula: k = f_W + f_X - f_out (right shift by k bits)
+  granularity: per_channel
+  identity_rescale: False
+  f_X: 8
+  f_out: 5
+  output_scale (S_out): 0.03125
+
+Values:
+[11, 11, 11, 11, 11, 11, 11]

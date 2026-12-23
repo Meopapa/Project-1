@@ -1,0 +1,470 @@
+Name: model.lif_nodes
+Number of LIF nodes: 36
+
+[patch_embed1.proj_lif]
+  u_bits: 16
+  scale_u (S_U): 0.001953125
+  frac_bits_u (f_U): 9
+  q_vth: 512
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed1.proj1_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed1.proj2_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed1.proj_res_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed2.proj3_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed2.proj4_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed2.proj_res_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed3.proj3_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed3.proj4_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[patch_embed3.proj_res_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage1.0.tssa.q_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage1.0.tssa.k_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage1.0.tssa.attn_lif]
+  u_bits: 16
+  scale_u (S_U): 0.0009765625
+  frac_bits_u (f_U): 10
+  q_vth: 512
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage1.0.tssa.proj_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage1.0.mlp.fc1_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage1.0.mlp.fc2_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.0.tssa.q_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.0.tssa.k_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.0.tssa.attn_lif]
+  u_bits: 16
+  scale_u (S_U): 0.0009765625
+  frac_bits_u (f_U): 10
+  q_vth: 512
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.0.tssa.proj_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.0.mlp.fc1_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.0.mlp.fc2_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.1.tssa.q_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.1.tssa.k_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.1.tssa.attn_lif]
+  u_bits: 16
+  scale_u (S_U): 0.0009765625
+  frac_bits_u (f_U): 10
+  q_vth: 512
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.1.tssa.proj_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.1.mlp.fc1_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage2.1.mlp.fc2_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage3.0.attn.q_lif]
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage3.0.attn.k_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage3.0.attn.v_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage3.0.attn.attn_lif]
+  u_bits: 16
+  scale_u (S_U): 0.001953125
+  frac_bits_u (f_U): 9
+  q_vth: 256
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage3.0.attn.proj_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage3.0.mlp.fc1_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[stage3.0.mlp.fc2_lif]
+  u_bits: 16
+  scale_u (S_U): 0.0009765625
+  frac_bits_u (f_U): 10
+  q_vth: 1024
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False
+
+[decoder.0.0.decoder_lif]
+  u_bits: 16
+  scale_u (S_U): 0.00048828125
+  frac_bits_u (f_U): 11
+  q_vth: 2048
+  beta_mode: pow2
+  beta: 0.5
+  k_beta: 1
+  q_beta: None
+  beta_fixed_bits: None
+  input_shift_k: 1
+  su_eq_sw_applied: False

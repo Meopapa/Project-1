@@ -1,0 +1,29 @@
+Name: model.decoder.0.0.decoder_linear.activations
+Op type: Linear
+Input type: continuous
+Mode: linear
+
+Input Activation Parameters:
+  bits: 8
+  unsigned: False
+  symmetric: True
+  scale (S_X): 0.005648011748246321
+  zero_point (Z_X): 0
+  frac_bits (f_X): None
+  r_min: -0.7172974920272828
+  r_max: 0.7172974920272828
+  obs_min: -1.1385674476623535
+  obs_max: 0.8117408752441406
+
+Output Activation / Membrane Parameters:
+  target: LIF membrane (decoder.0.0.decoder_lif)
+  u_bits: 16
+  scale_u (S_U): 0.0003787362850206788
+  zero_point (Z_U): 0
+  frac_bits_u (f_U): None
+  q_vth: 2640
+  beta_mode: pow2
+  k_beta: 1
+  q_beta: None
+  input_shift_k: 1
+  su_eq_sw_applied: False

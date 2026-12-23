@@ -1,0 +1,23 @@
+Name: model.stage2.1.tssa.q_conv.activations
+Op type: Conv1d
+Input type: spike
+Mode: linear
+
+Input Activation Parameters:
+  note: SNN spike / residual-spike integer input (lossless)
+  scale (S_X): 1.0
+  zero_point (Z_X): 0
+  frac_bits (f_X): 0
+
+Output Activation / Membrane Parameters:
+  target: LIF membrane (stage2.1.tssa.q_lif)
+  u_bits: 16
+  scale_u (S_U): 0.005760867614299059
+  zero_point (Z_U): 0
+  frac_bits_u (f_U): None
+  q_vth: 174
+  beta_mode: pow2
+  k_beta: 1
+  q_beta: None
+  input_shift_k: 1
+  su_eq_sw_applied: True

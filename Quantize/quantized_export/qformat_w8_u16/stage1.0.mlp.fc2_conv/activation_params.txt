@@ -1,0 +1,23 @@
+Name: model.stage1.0.mlp.fc2_conv.activations
+Op type: Conv2d
+Input type: spike
+Mode: qformat
+
+Input Activation Parameters:
+  note: SNN spike / residual-spike integer input (lossless)
+  scale (S_X): 1.0
+  zero_point (Z_X): 0
+  frac_bits (f_X): 0
+
+Output Activation / Membrane Parameters:
+  target: LIF membrane (stage1.0.mlp.fc2_lif)
+  u_bits: 16
+  scale_u (S_U): 0.000244140625
+  zero_point (Z_U): 0
+  frac_bits_u (f_U): 12
+  q_vth: 4096
+  beta_mode: pow2
+  k_beta: 1
+  q_beta: None
+  input_shift_k: 1
+  su_eq_sw_applied: False

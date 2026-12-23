@@ -1,0 +1,1334 @@
+{
+  "layers": {
+    "decoder.0.0.decoder_linear": {
+      "name": "decoder.0.0.decoder_linear",
+      "op_type": "Linear",
+      "shape": [
+        192,
+        192
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 26.3237,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.001990820746868849,
+        "max": 0.05214383080601692,
+        "first": 0.0177678931504488
+      },
+      "frac_bits_summary": null,
+      "mse": 3.1047107432213e-05,
+      "sqnr_db": 43.247,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 2.2565224170684814,
+          "percentile": 2.2283677151203194,
+          "kurtosis": 3.4201663930567765,
+          "abs_max_over_p": 1.0126346750390978,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.001990820746868849,
+        "max_scale": 0.05214383080601692
+      }
+    },
+    "head": {
+      "name": "head",
+      "op_type": "Linear",
+      "shape": [
+        7,
+        192
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 1.489,
+      "scale_summary": {
+        "count": 7,
+        "min": 0.0027737529017031193,
+        "max": 0.004109235480427742,
+        "first": 0.004109235480427742
+      },
+      "frac_bits_summary": null,
+      "mse": 1.0739916489509033e-06,
+      "sqnr_db": 43.785,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 7,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.5271443724632263,
+          "percentile": 0.5136076309382934,
+          "kurtosis": 2.6793940323622287,
+          "abs_max_over_p": 1.0263561923723816,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0027737529017031193,
+        "max_scale": 0.004109235480427742
+      }
+    },
+    "patch_embed1.proj1_conv": {
+      "name": "patch_embed1.proj1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        48,
+        24,
+        3,
+        3
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 13.7389,
+      "scale_summary": {
+        "count": 48,
+        "min": 0.0003246247360948473,
+        "max": 0.004415379837155342,
+        "first": 0.002617679303511977
+      },
+      "frac_bits_summary": null,
+      "mse": 5.370727653538419e-07,
+      "sqnr_db": 42.47,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 48,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.3358033001422882,
+          "percentile": 0.3294413965940483,
+          "kurtosis": 3.518236770553128,
+          "abs_max_over_p": 1.019311184368488,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0003246247360948473,
+        "max_scale": 0.004415379837155342
+      }
+    },
+    "patch_embed1.proj2_conv": {
+      "name": "patch_embed1.proj2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        48,
+        48,
+        3,
+        3
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.9064,
+      "scale_summary": {
+        "count": 48,
+        "min": 0.0015473411185666919,
+        "max": 0.0044521852396428585,
+        "first": 0.0022918519098311663
+      },
+      "frac_bits_summary": null,
+      "mse": 5.47189322642386e-07,
+      "sqnr_db": 42.334,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 48,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.29106518626213074,
+          "percentile": 0.2906632595956326,
+          "kurtosis": 3.546171901605257,
+          "abs_max_over_p": 1.001382791437271,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0015473411185666919,
+        "max_scale": 0.0044521852396428585
+      }
+    },
+    "patch_embed1.proj_conv": {
+      "name": "patch_embed1.proj_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        24,
+        3,
+        3,
+        3
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 6.255,
+      "scale_summary": {
+        "count": 24,
+        "min": 0.0016891437117010355,
+        "max": 0.010618668980896473,
+        "first": 0.005851184483617544
+      },
+      "frac_bits_summary": null,
+      "mse": 3.4211023070458306e-06,
+      "sqnr_db": 48.199,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 24,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.7431004047393799,
+          "percentile": 0.741086155176163,
+          "kurtosis": 2.716672296306333,
+          "abs_max_over_p": 1.0027179694953794,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0016891437117010355,
+        "max_scale": 0.010618668980896473
+      }
+    },
+    "patch_embed1.proj_res_conv": {
+      "name": "patch_embed1.proj_res_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        48,
+        24,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.7425,
+      "scale_summary": {
+        "count": 48,
+        "min": 0.0051538413390517235,
+        "max": 0.01928800344467163,
+        "first": 0.00789927039295435
+      },
+      "frac_bits_summary": null,
+      "mse": 5.815932749303009e-06,
+      "sqnr_db": 45.573,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 48,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 1.004746913909912,
+          "percentile": 1.003207303285599,
+          "kurtosis": 2.821026473001487,
+          "abs_max_over_p": 1.0015346884131233,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0051538413390517235,
+        "max_scale": 0.01928800344467163
+      }
+    },
+    "patch_embed2.proj3_conv": {
+      "name": "patch_embed2.proj3_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        48,
+        3,
+        3
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.4774,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.0006669784197583795,
+        "max": 0.0016691179480403662,
+        "first": 0.0012999424943700433
+      },
+      "frac_bits_summary": null,
+      "mse": 1.1239367562953731e-07,
+      "sqnr_db": 42.588,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.16509269177913666,
+          "percentile": 0.1576008588671697,
+          "kurtosis": 2.7840916687114565,
+          "abs_max_over_p": 1.0475367518033722,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0006669784197583795,
+        "max_scale": 0.0016691179480403662
+      }
+    },
+    "patch_embed2.proj4_conv": {
+      "name": "patch_embed2.proj4_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        96,
+        3,
+        3
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.2799,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.001265739556401968,
+        "max": 0.002929666545242071,
+        "first": 0.0018981003668159246
+      },
+      "frac_bits_summary": null,
+      "mse": 3.3390025115088685e-07,
+      "sqnr_db": 41.786,
+      "diagnostics": {
+        "outlier_channels": 2,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.24105875194072723,
+          "percentile": 0.22556374965608222,
+          "kurtosis": 3.0449455739011664,
+          "abs_max_over_p": 1.0686945588919774,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.001265739556401968,
+        "max_scale": 0.002929666545242071
+      }
+    },
+    "patch_embed2.proj_res_conv": {
+      "name": "patch_embed2.proj_res_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        48,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 6.2676,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.001286549842916429,
+        "max": 0.008078351616859436,
+        "first": 0.0023345178924500942
+      },
+      "frac_bits_summary": null,
+      "mse": 8.979544004226636e-07,
+      "sqnr_db": 44.675,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.2964837849140167,
+          "percentile": 0.29569059273600584,
+          "kurtosis": 1.8101158174200571,
+          "abs_max_over_p": 1.0026825073150671,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.001286549842916429,
+        "max_scale": 0.008078351616859436
+      }
+    },
+    "patch_embed3.proj3_conv": {
+      "name": "patch_embed3.proj3_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        192,
+        96,
+        3,
+        3
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.5392,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.0006200035568326712,
+        "max": 0.0015663423109799623,
+        "first": 0.0012897173874080181
+      },
+      "frac_bits_summary": null,
+      "mse": 8.140267049493372e-08,
+      "sqnr_db": 41.857,
+      "diagnostics": {
+        "outlier_channels": 10,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.16544859111309052,
+          "percentile": 0.13087307012081376,
+          "kurtosis": 3.620554881792055,
+          "abs_max_over_p": 1.2641912576847079,
+          "has_outlier": true,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0006200035568326712,
+        "max_scale": 0.0015663423109799623
+      }
+    },
+    "patch_embed3.proj4_conv": {
+      "name": "patch_embed3.proj4_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        192,
+        192,
+        3,
+        3
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.5628,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.0011370796710252762,
+        "max": 0.004030628129839897,
+        "first": 0.0012638743501156569
+      },
+      "frac_bits_summary": null,
+      "mse": 2.4432006579290635e-07,
+      "sqnr_db": 40.585,
+      "diagnostics": {
+        "outlier_channels": 28,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.1605120450258255,
+          "percentile": 0.1505954159051191,
+          "kurtosis": 3.3706132185526956,
+          "abs_max_over_p": 1.0658494753051067,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0011370796710252762,
+        "max_scale": 0.004030628129839897
+      }
+    },
+    "patch_embed3.proj_res_conv": {
+      "name": "patch_embed3.proj_res_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        192,
+        96,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 4.8704,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.0008895015344023705,
+        "max": 0.004332189913839102,
+        "first": 0.001687740790657699
+      },
+      "frac_bits_summary": null,
+      "mse": 3.177416371190113e-07,
+      "sqnr_db": 43.781,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.2143430858850479,
+          "percentile": 0.21423408247530462,
+          "kurtosis": 2.322433923164833,
+          "abs_max_over_p": 1.0005088051746194,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0008895015344023705,
+        "max_scale": 0.004332189913839102
+      }
+    },
+    "stage1.0.mlp.fc1_conv": {
+      "name": "stage1.0.mlp.fc1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        120,
+        48,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 6.0227,
+      "scale_summary": {
+        "count": 120,
+        "min": 0.001589084742590785,
+        "max": 0.009456215426325798,
+        "first": 0.008316818624734879
+      },
+      "frac_bits_summary": null,
+      "mse": 2.066811187370692e-06,
+      "sqnr_db": 44.455,
+      "diagnostics": {
+        "outlier_channels": 3,
+        "total_channels": 120,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 1.0669050216674805,
+          "percentile": 1.0657623791694641,
+          "kurtosis": 3.9313231549431515,
+          "abs_max_over_p": 1.0010721362663475,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.001589084742590785,
+        "max_scale": 0.009456215426325798
+      }
+    },
+    "stage1.0.mlp.fc2_conv": {
+      "name": "stage1.0.mlp.fc2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        48,
+        120,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 4.8047,
+      "scale_summary": {
+        "count": 48,
+        "min": 0.0016126565169543028,
+        "max": 0.0077095297165215015,
+        "first": 0.002706655068323016
+      },
+      "frac_bits_summary": null,
+      "mse": 1.1798140214849849e-06,
+      "sqnr_db": 43.276,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 48,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.3437452018260956,
+          "percentile": 0.34238624173402804,
+          "kurtosis": 2.7770158455305443,
+          "abs_max_over_p": 1.0039690849877174,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0016126565169543028,
+        "max_scale": 0.0077095297165215015
+      }
+    },
+    "stage1.0.tssa.k_conv": {
+      "name": "stage1.0.tssa.k_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 4.5996,
+      "scale_summary": {
+        "count": 48,
+        "min": 0.0017813333543017507,
+        "max": 0.008152385242283344,
+        "first": 0.004328705836087465
+      },
+      "frac_bits_summary": null,
+      "mse": 1.3597461107146113e-06,
+      "sqnr_db": 44.53,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 48,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.5500905513763428,
+          "percentile": 0.5497456379532815,
+          "kurtosis": 3.2303739636079554,
+          "abs_max_over_p": 1.0006274054749127,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0017813333543017507,
+        "max_scale": 0.008152385242283344
+      }
+    },
+    "stage1.0.tssa.proj_conv": {
+      "name": "stage1.0.tssa.proj_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.8613,
+      "scale_summary": {
+        "count": 48,
+        "min": 0.004107082262635231,
+        "max": 0.01585850492119789,
+        "first": 0.005327113904058933
+      },
+      "frac_bits_summary": null,
+      "mse": 6.70226275020934e-06,
+      "sqnr_db": 45.299,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 48,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.6765434741973877,
+          "percentile": 0.6744094545841218,
+          "kurtosis": 2.605724019125146,
+          "abs_max_over_p": 1.003164278909141,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.004107082262635231,
+        "max_scale": 0.01585850492119789
+      }
+    },
+    "stage1.0.tssa.q_conv": {
+      "name": "stage1.0.tssa.q_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        48,
+        48,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.1198,
+      "scale_summary": {
+        "count": 48,
+        "min": 0.002022173022851348,
+        "max": 0.006245758384466171,
+        "first": 0.004414520226418972
+      },
+      "frac_bits_summary": null,
+      "mse": 1.3710857678419622e-06,
+      "sqnr_db": 44.807,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 48,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.5644189715385437,
+          "percentile": 0.5606440505683424,
+          "kurtosis": 3.292062930716813,
+          "abs_max_over_p": 1.0067331865314089,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.002022173022851348,
+        "max_scale": 0.006245758384466171
+      }
+    },
+    "stage2.0.mlp.fc1_conv": {
+      "name": "stage2.0.mlp.fc1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        240,
+        96,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 5.8515,
+      "scale_summary": {
+        "count": 240,
+        "min": 0.001812987495213747,
+        "max": 0.010715939104557037,
+        "first": 0.00562524888664484
+      },
+      "frac_bits_summary": null,
+      "mse": 2.0361586460392674e-06,
+      "sqnr_db": 43.61,
+      "diagnostics": {
+        "outlier_channels": 3,
+        "total_channels": 240,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.7252858877182007,
+          "percentile": 0.7071196380257636,
+          "kurtosis": 4.262017882732741,
+          "abs_max_over_p": 1.0256904895798908,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.001812987495213747,
+        "max_scale": 0.010715939104557037
+      }
+    },
+    "stage2.0.mlp.fc2_conv": {
+      "name": "stage2.0.mlp.fc2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        240,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.8186,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.0017635204130783677,
+        "max": 0.00680893799290061,
+        "first": 0.00467644864693284
+      },
+      "frac_bits_summary": null,
+      "mse": 1.5411917252753648e-06,
+      "sqnr_db": 42.97,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.5999080538749695,
+          "percentile": 0.5846660276055351,
+          "kurtosis": 2.95124442230725,
+          "abs_max_over_p": 1.0260696287278006,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0017635204130783677,
+        "max_scale": 0.00680893799290061
+      }
+    },
+    "stage2.0.tssa.k_conv": {
+      "name": "stage2.0.tssa.k_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 5.2859,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.001834608381614089,
+        "max": 0.009600535966455936,
+        "first": 0.003969740122556686
+      },
+      "frac_bits_summary": null,
+      "mse": 2.037361371919972e-06,
+      "sqnr_db": 43.893,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.5062515735626221,
+          "percentile": 0.5041569770872596,
+          "kurtosis": 2.3236585550396356,
+          "abs_max_over_p": 1.0041546513696267,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.001834608381614089,
+        "max_scale": 0.009600535966455936
+      }
+    },
+    "stage2.0.tssa.proj_conv": {
+      "name": "stage2.0.tssa.proj_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.2444,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.0042100632563233376,
+        "max": 0.013720450922846794,
+        "first": 0.007349935360252857
+      },
+      "frac_bits_summary": null,
+      "mse": 6.131415231745389e-06,
+      "sqnr_db": 44.402,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.9334418177604675,
+          "percentile": 0.9270489555597315,
+          "kurtosis": 3.46344081026265,
+          "abs_max_over_p": 1.006895927299628,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0042100632563233376,
+        "max_scale": 0.013720450922846794
+      }
+    },
+    "stage2.0.tssa.q_conv": {
+      "name": "stage2.0.tssa.q_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.0541,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.0027974967379122972,
+        "max": 0.008543725125491619,
+        "first": 0.004899231251329184
+      },
+      "frac_bits_summary": null,
+      "mse": 1.9323205007319647e-06,
+      "sqnr_db": 43.973,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.6222023963928223,
+          "percentile": 0.6048111197352437,
+          "kurtosis": 4.247958679077319,
+          "abs_max_over_p": 1.0287548890721314,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0027974967379122972,
+        "max_scale": 0.008543725125491619
+      }
+    },
+    "stage2.1.mlp.fc1_conv": {
+      "name": "stage2.1.mlp.fc1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        240,
+        96,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 4.6656,
+      "scale_summary": {
+        "count": 240,
+        "min": 0.0013804062036797404,
+        "max": 0.006441095378249884,
+        "first": 0.003986377734690905
+      },
+      "frac_bits_summary": null,
+      "mse": 1.0220993328495108e-06,
+      "sqnr_db": 43.987,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 240,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.5062699913978577,
+          "percentile": 0.4930857528746149,
+          "kurtosis": 2.7995318783858107,
+          "abs_max_over_p": 1.0267382264573264,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0013804062036797404,
+        "max_scale": 0.006441095378249884
+      }
+    },
+    "stage2.1.mlp.fc2_conv": {
+      "name": "stage2.1.mlp.fc2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        96,
+        240,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.2203,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.0018259001662954688,
+        "max": 0.005939308553934097,
+        "first": 0.0026949760504066944
+      },
+      "frac_bits_summary": null,
+      "mse": 9.633713351303182e-07,
+      "sqnr_db": 43.118,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.347474068403244,
+          "percentile": 0.3450032131671908,
+          "kurtosis": 3.475338576536242,
+          "abs_max_over_p": 1.0071618325330085,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0018259001662954688,
+        "max_scale": 0.005939308553934097
+      }
+    },
+    "stage2.1.tssa.k_conv": {
+      "name": "stage2.1.tssa.k_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.9469,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.0018366466974839568,
+        "max": 0.007248974405229092,
+        "first": 0.002858368679881096
+      },
+      "frac_bits_summary": null,
+      "mse": 1.0091330249391043e-06,
+      "sqnr_db": 43.718,
+      "diagnostics": {
+        "outlier_channels": 1,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.36301282048225403,
+          "percentile": 0.35418843239545966,
+          "kurtosis": 3.254315884843675,
+          "abs_max_over_p": 1.0249143881608809,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0018366466974839568,
+        "max_scale": 0.007248974405229092
+      }
+    },
+    "stage2.1.tssa.proj_conv": {
+      "name": "stage2.1.tssa.proj_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.6464,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.004407069180160761,
+        "max": 0.015989674255251884,
+        "first": 0.006538250483572483
+      },
+      "frac_bits_summary": null,
+      "mse": 8.078475698353502e-06,
+      "sqnr_db": 44.416,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.8387452363967896,
+          "percentile": 0.8373278594017031,
+          "kurtosis": 2.620627683256322,
+          "abs_max_over_p": 1.0016927383690533,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.004407069180160761,
+        "max_scale": 0.015989674255251884
+      }
+    },
+    "stage2.1.tssa.q_conv": {
+      "name": "stage2.1.tssa.q_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        96,
+        96,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.2911,
+      "scale_summary": {
+        "count": 96,
+        "min": 0.001805123290978372,
+        "max": 0.006000903435051441,
+        "first": 0.0034433898981660604
+      },
+      "frac_bits_summary": null,
+      "mse": 9.787649449822202e-07,
+      "sqnr_db": 43.902,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 96,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.43731051683425903,
+          "percentile": 0.434258792251349,
+          "kurtosis": 3.3528790231551366,
+          "abs_max_over_p": 1.00702743303616,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.001805123290978372,
+        "max_scale": 0.006000903435051441
+      }
+    },
+    "stage3.0.attn.k_conv": {
+      "name": "stage3.0.attn.k_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.6618,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.0035332748666405678,
+        "max": 0.012938052415847778,
+        "first": 0.006353129167109728
+      },
+      "frac_bits_summary": null,
+      "mse": 3.163007580756783e-06,
+      "sqnr_db": 42.56,
+      "diagnostics": {
+        "outlier_channels": 6,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.8078786134719849,
+          "percentile": 0.8068474293947221,
+          "kurtosis": 5.365873668590888,
+          "abs_max_over_p": 1.0012780409773832,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0035332748666405678,
+        "max_scale": 0.012938052415847778
+      }
+    },
+    "stage3.0.attn.proj_conv": {
+      "name": "stage3.0.attn.proj_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 8.6062,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.001671598176471889,
+        "max": 0.014386093243956566,
+        "first": 0.007538105361163616
+      },
+      "frac_bits_summary": null,
+      "mse": 1.6698444693673033e-06,
+      "sqnr_db": 42.229,
+      "diagnostics": {
+        "outlier_channels": 6,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.9573394060134888,
+          "percentile": 0.8914146642685026,
+          "kurtosis": 6.996746836593825,
+          "abs_max_over_p": 1.073955190987445,
+          "has_outlier": true,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.001671598176471889,
+        "max_scale": 0.014386093243956566
+      }
+    },
+    "stage3.0.attn.q_conv": {
+      "name": "stage3.0.attn.q_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.5307,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.0036213910207152367,
+        "max": 0.009029028937220573,
+        "first": 0.0049489084631204605
+      },
+      "frac_bits_summary": null,
+      "mse": 2.3723024564305724e-06,
+      "sqnr_db": 41.928,
+      "diagnostics": {
+        "outlier_channels": 19,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.6352675557136536,
+          "percentile": 0.628511352121831,
+          "kurtosis": 4.164388647363245,
+          "abs_max_over_p": 1.0107495331134655,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0036213910207152367,
+        "max_scale": 0.009029028937220573
+      }
+    },
+    "stage3.0.attn.v_conv": {
+      "name": "stage3.0.attn.v_conv",
+      "op_type": "Conv1d",
+      "shape": [
+        192,
+        192,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 2.5912,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.0042153880931437016,
+        "max": 0.011089065112173557,
+        "first": 0.007351047359406948
+      },
+      "frac_bits_summary": null,
+      "mse": 3.6196199556945993e-06,
+      "sqnr_db": 43.119,
+      "diagnostics": {
+        "outlier_channels": 0,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.9382743835449219,
+          "percentile": 0.8966379783749637,
+          "kurtosis": 3.5954108297469856,
+          "abs_max_over_p": 1.0464361383012335,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0042153880931437016,
+        "max_scale": 0.011089065112173557
+      }
+    },
+    "stage3.0.mlp.fc1_conv": {
+      "name": "stage3.0.mlp.fc1_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        480,
+        192,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 15.5616,
+      "scale_summary": {
+        "count": 480,
+        "min": 0.0007187855080701411,
+        "max": 0.011129211634397507,
+        "first": 0.0033789309673011303
+      },
+      "frac_bits_summary": null,
+      "mse": 9.331546450957142e-07,
+      "sqnr_db": 41.336,
+      "diagnostics": {
+        "outlier_channels": 35,
+        "total_channels": 480,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 0.42912423610687256,
+          "percentile": 0.41072349521518003,
+          "kurtosis": 3.8132968555802775,
+          "abs_max_over_p": 1.0448007993359432,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.0007187855080701411,
+        "max_scale": 0.011129211634397507
+      }
+    },
+    "stage3.0.mlp.fc2_conv": {
+      "name": "stage3.0.mlp.fc2_conv",
+      "op_type": "Conv2d",
+      "shape": [
+        192,
+        480,
+        1,
+        1
+      ],
+      "granularity": "per_channel",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 3.9592,
+      "scale_summary": {
+        "count": 192,
+        "min": 0.004948443733155727,
+        "max": 0.01939576491713524,
+        "first": 0.007919909432530403
+      },
+      "frac_bits_summary": null,
+      "mse": 8.200017273510031e-06,
+      "sqnr_db": 37.803,
+      "diagnostics": {
+        "outlier_channels": 152,
+        "total_channels": 192,
+        "selected_method": "mse",
+        "sample_channel_0": {
+          "abs_max": 1.01088285446167,
+          "percentile": 1.0052338278293618,
+          "kurtosis": 5.381493759278915,
+          "abs_max_over_p": 1.0056196145373524,
+          "has_outlier": false,
+          "selected_method": "mse"
+        },
+        "min_scale": 0.004948443733155727,
+        "max_scale": 0.01939576491713524
+      }
+    }
+  },
+  "prompts": {
+    "model.prompt": {
+      "name": "model.prompt",
+      "op_type": "PromptVector",
+      "shape": [
+        192
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 1.0,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.02349179983139038,
+        "max": 0.02349179983139038,
+        "first": 0.02349179983139038
+      },
+      "frac_bits_summary": null,
+      "mse": 4.2974846902504294e-05,
+      "sqnr_db": 43.474,
+      "diagnostics": {
+        "abs_max": 2.998450756072998,
+        "percentile": 2.9058086266517766,
+        "kurtosis": 2.80053978918315,
+        "abs_max_over_p": 1.0318817036233967,
+        "has_outlier": false,
+        "selected_method": "mse"
+      }
+    },
+    "model.prompt_2": {
+      "name": "model.prompt_2",
+      "op_type": "PromptVector",
+      "shape": [
+        192
+      ],
+      "granularity": "per_tensor",
+      "bits": 8,
+      "mode": "linear",
+      "zero_point": 0,
+      "channel_ratio": 1.0,
+      "scale_summary": {
+        "count": 1,
+        "min": 0.025255639106035233,
+        "max": 0.025255639106035233,
+        "first": 0.025255639106035233
+      },
+      "frac_bits_summary": null,
+      "mse": 4.760674231871959e-05,
+      "sqnr_db": 43.239,
+      "diagnostics": {
+        "abs_max": 3.2074661254882812,
+        "percentile": 3.122551740407955,
+        "kurtosis": 3.087865093532151,
+        "abs_max_over_p": 1.0271939081045403,
+        "has_outlier": false,
+        "selected_method": "mse"
+      }
+    }
+  }
+}

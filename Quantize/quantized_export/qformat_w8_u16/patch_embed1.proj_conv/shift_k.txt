@@ -1,0 +1,17 @@
+Name: model.patch_embed1.proj_conv.shift_k
+Shape: (24,)
+Number of parameters: 24
+Smallest parameter: 2
+Biggest parameter: 5
+Datatype: int32
+Quantization Parameters:
+  mode: qformat
+  formula: k = f_W + f_X - f_out (right shift by k bits)
+  granularity: per_channel
+  identity_rescale: False
+  f_X: 5
+  f_out: 9
+  output_scale (S_out): 0.001953125
+
+Values:
+[3, 5, 3, 3, 2, 3, 3, 5, 2, 2, 4, 2, 4, 3, 3, 3, 2, 3, 4, 3, 3, 2, 5, 2]

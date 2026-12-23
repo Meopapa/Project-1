@@ -1,0 +1,18 @@
+{
+  "samples": 3068,
+  "fp32_acc1_pass1": 85.854,
+  "fp32_acc1_pass2": 82.9531,
+  "ptq_acc1_pass1": 85.6584,
+  "ptq_acc1_pass2": 82.8227,
+  "drop_acc1_pass1": 0.1956,
+  "drop_acc1_pass2": 0.1304,
+  "agreement_pass1": 91.8514,
+  "agreement_pass2": 90.2868,
+  "cosine_sim_pass1": 0.984898,
+  "cosine_sim_pass2": 0.985207,
+  "mse_pass1": 0.14435744726595698,
+  "mse_pass2": 0.2189261916213738,
+  "max_abs_diff_pass1": 3.561087131500244,
+  "max_abs_diff_pass2": 4.155843257904053,
+  "recommend_qat": false
+}

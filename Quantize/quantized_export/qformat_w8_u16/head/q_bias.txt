@@ -1,0 +1,16 @@
+Name: model.head.bias
+Shape: (7,)
+Number of parameters: 7
+Smallest parameter: -11758
+Biggest parameter: 6381
+Datatype: int32
+Quantization Parameters:
+  mode: qformat
+  bias_scale (S_b = S_W * S_X): [1.5258789e-05, 1.5258789e-05, 1.5258789e-05, 1.5258789e-05, 1.5258789e-05, 1.5258789e-05, 1.5258789e-05]
+  bias_zero_point (Z_b): 0
+  input_scale (S_X): 0.00390625
+  input_zero_point (Z_X): 0
+  has_padding_zp_offset: False
+
+Values:
+[  2149, -11508, -11758,   -711,   5400,   6381,   3185]

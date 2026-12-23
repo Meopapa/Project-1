@@ -1,0 +1,15 @@
+Name: model.patch_embed3.proj4_conv.rescale_shift_n
+Shape: (1,)
+Number of parameters: 1
+Smallest parameter: -1
+Biggest parameter: -1
+Datatype: int32
+Quantization Parameters:
+  mode: linear
+  formula: M = (S_W * S_X) / S_out = 2^(-n) * (M0 / 2^31)
+  granularity: per_tensor
+  identity_rescale: True
+  output_scale (S_out): 0.002755633322522044
+
+Values:
+[-1]
